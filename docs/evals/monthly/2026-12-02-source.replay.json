@@ -1,0 +1,4062 @@
+{
+  "schema_version": 1,
+  "kind": "eval-live",
+  "ahd_version": "0.12.0",
+  "ahd_commit": "ab349e2540accfe215fdcb7f7e748274593d7a71",
+  "git_dirty": true,
+  "node_version": "v22.22.2",
+  "platform": "linux-x64",
+  "invoked_at": "2026-12-02T02:13:57.881Z",
+  "argv": [
+    "/opt/hostedtoolcache/node/22.22.2/x64/bin/node",
+    "/home/runner/work/ahd/ahd/bin/ahd.js",
+    "eval-live",
+    "swiss-editorial",
+    "--brief",
+    "briefs/landing.yml",
+    "--models",
+    "cf:@cf/google/gemma-4-26b-a4b-it,cf:@cf/meta/llama-4-scout-17b-16e-instruct,cf:@cf/mistralai/mistral-small-3.1-24b-instruct,cf:@cf/openai/gpt-oss-120b,cf:@cf/qwen/qwen3-30b-a3b-fp8",
+    "--n",
+    "30",
+    "--sample-concurrency",
+    "6",
+    "--out",
+    "/home/runner/work/_temp/monthly-samples.vVCxNQ",
+    "--report",
+    "docs/evals/monthly/2026-12-02-source.md"
+  ],
+  "token": {
+    "path": "/home/runner/work/ahd/ahd/tokens/swiss-editorial.yml",
+    "hash": "sha256:380a3d833d9463dbc681df7465993ab6413d8e77188f55f97359f60dc4b746b1"
+  },
+  "brief": {
+    "path": "briefs/landing.yml",
+    "hash": "sha256:8b7d4275964399a91e6ddec525151ba672ed9c4721279a37ec16ab3450493a4c"
+  },
+  "sampling": {
+    "n": 30,
+    "temperature": null,
+    "seed": null
+  },
+  "models": [
+    {
+      "id": "@cf/google/gemma-4-26b-a4b-it",
+      "provider": "cloudflare-workers-ai",
+      "provider_request_ids": [
+        "a636d0bd3b292a96-IAD",
+        "a636d0bd3c2c32a5-IAD",
+        "a636d0bd3ac42c61-IAD",
+        "a636d0bd4d46cc24-IAD",
+        "a636d3ab1c1b1ee9-IAD",
+        "a636d3238c922a96-IAD",
+        "a636d3738a7ecc24-IAD",
+        "a636d348f8542c61-IAD",
+        "a636d3ab0ccef273-IAD",
+        "a636d5c12b067137-IAD",
+        "a636d5fe8c37d6a5-IAD",
+        "a636d570eb2b2a96-IAD",
+        "a636d5d07f1f2c61-IAD",
+        "a636d630d9e99c2e-IAD",
+        "a636d6b23d877137-IAD",
+        "a636d7b30f992a96-IAD",
+        "a636d841789a9c54-IAD",
+        "a636d7ebbdd1f2b9-IAD",
+        "a636d8e64efa7137-IAD",
+        "a636d9306a932a96-IAD",
+        "a636d9bec8769c54-IAD",
+        "a636d9fb4a802c7f-IAD",
+        "a636da4b1910add9-IAD",
+        "a636dc67aa7f2c61-IAD",
+        "a636dc67a8470589-IAD",
+        "a636dc67aa17cc24-IAD",
+        "a636dedf0dc9cc24-IAD",
+        "a636de67584c2c61-IAD",
+        "a636de99cdc70589-IAD",
+        "a636df55b8f11771-IAD",
+        "a636df55b902c746-IAD",
+        "a636df55bcc3c981-IAD",
+        "a636e0e6f8b5cc24-IAD",
+        "a636e0e85cf72c61-IAD",
+        "a636e1d8fa0707fb-IAD",
+        "a636e1978a69180d-IAD",
+        "a636e2162b177137-IAD",
+        "a636e3dde9a232a5-IAD",
+        "a636e41008f82a96-IAD",
+        "a636e3d5ee512c61-IAD",
+        "a636e4386a86180d-IAD",
+        "a636e4f0cd7cc981-IAD",
+        "a636e6aca806f273-IAD",
+        "a636e6e1ce7edac4-IAD",
+        "a636e6762a1a9c2e-IAD",
+        "a636e7307ad407fb-IAD",
+        "a636e6c10b0d2c61-IAD"
+      ],
+      "sample_requests": [
+        {
+          "condition": "raw",
+          "sample": 2,
+          "request_id": "a636d0bd3b292a96-IAD"
+        },
+        {
+          "condition": "raw",
+          "sample": 4,
+          "request_id": "a636d0bd3c2c32a5-IAD"
+        },
+        {
+          "condition": "raw",
+          "sample": 5,
+          "request_id": "a636d0bd3ac42c61-IAD"
+        },
+        {
+          "condition": "raw",
+          "sample": 6,
+          "request_id": "a636d0bd4d46cc24-IAD"
+        },
+        {
+          "condition": "raw",
+          "sample": 12,
+          "request_id": "a636d3ab1c1b1ee9-IAD"
+        },
+        {
+          "condition": "raw",
+          "sample": 7,
+          "request_id": "a636d3238c922a96-IAD"
+        },
+        {
+          "condition": "raw",
+          "sample": 10,
+          "request_id": "a636d3738a7ecc24-IAD"
+        },
+        {
+          "condition": "raw",
+          "sample": 9,
+          "request_id": "a636d348f8542c61-IAD"
+        },
+        {
+          "condition": "raw",
+          "sample": 11,
+          "request_id": "a636d3ab0ccef273-IAD"
+        },
+        {
+          "condition": "raw",
+          "sample": 15,
+          "request_id": "a636d5c12b067137-IAD"
+        },
+        {
+          "condition": "raw",
+          "sample": 17,
+          "request_id": "a636d5fe8c37d6a5-IAD"
+        },
+        {
+          "condition": "raw",
+          "sample": 14,
+          "request_id": "a636d570eb2b2a96-IAD"
+        },
+        {
+          "condition": "raw",
+          "sample": 16,
+          "request_id": "a636d5d07f1f2c61-IAD"
+        },
+        {
+          "condition": "raw",
+          "sample": 19,
+          "request_id": "a636d630d9e99c2e-IAD"
+        },
+        {
+          "condition": "raw",
+          "sample": 20,
+          "request_id": "a636d6b23d877137-IAD"
+        },
+        {
+          "condition": "raw",
+          "sample": 22,
+          "request_id": "a636d7b30f992a96-IAD"
+        },
+        {
+          "condition": "raw",
+          "sample": 25,
+          "request_id": "a636d841789a9c54-IAD"
+        },
+        {
+          "condition": "raw",
+          "sample": 24,
+          "request_id": "a636d7ebbdd1f2b9-IAD"
+        },
+        {
+          "condition": "raw",
+          "sample": 26,
+          "request_id": "a636d8e64efa7137-IAD"
+        },
+        {
+          "condition": "raw",
+          "sample": 27,
+          "request_id": "a636d9306a932a96-IAD"
+        },
+        {
+          "condition": "raw",
+          "sample": 28,
+          "request_id": "a636d9bec8769c54-IAD"
+        },
+        {
+          "condition": "raw",
+          "sample": 29,
+          "request_id": "a636d9fb4a802c7f-IAD"
+        },
+        {
+          "condition": "raw",
+          "sample": 30,
+          "request_id": "a636da4b1910add9-IAD"
+        },
+        {
+          "condition": "compiled",
+          "sample": 2,
+          "request_id": "a636dc67aa7f2c61-IAD"
+        },
+        {
+          "condition": "compiled",
+          "sample": 5,
+          "request_id": "a636dc67a8470589-IAD"
+        },
+        {
+          "condition": "compiled",
+          "sample": 1,
+          "request_id": "a636dc67aa17cc24-IAD"
+        },
+        {
+          "condition": "compiled",
+          "sample": 9,
+          "request_id": "a636dedf0dc9cc24-IAD"
+        },
+        {
+          "condition": "compiled",
+          "sample": 7,
+          "request_id": "a636de67584c2c61-IAD"
+        },
+        {
+          "condition": "compiled",
+          "sample": 8,
+          "request_id": "a636de99cdc70589-IAD"
+        },
+        {
+          "condition": "compiled",
+          "sample": 10,
+          "request_id": "a636df55b8f11771-IAD"
+        },
+        {
+          "condition": "compiled",
+          "sample": 12,
+          "request_id": "a636df55b902c746-IAD"
+        },
+        {
+          "condition": "compiled",
+          "sample": 11,
+          "request_id": "a636df55bcc3c981-IAD"
+        },
+        {
+          "condition": "compiled",
+          "sample": 13,
+          "request_id": "a636e0e6f8b5cc24-IAD"
+        },
+        {
+          "condition": "compiled",
+          "sample": 14,
+          "request_id": "a636e0e85cf72c61-IAD"
+        },
+        {
+          "condition": "compiled",
+          "sample": 17,
+          "request_id": "a636e1d8fa0707fb-IAD"
+        },
+        {
+          "condition": "compiled",
+          "sample": 16,
+          "request_id": "a636e1978a69180d-IAD"
+        },
+        {
+          "condition": "compiled",
+          "sample": 18,
+          "request_id": "a636e2162b177137-IAD"
+        },
+        {
+          "condition": "compiled",
+          "sample": 21,
+          "request_id": "a636e3dde9a232a5-IAD"
+        },
+        {
+          "condition": "compiled",
+          "sample": 22,
+          "request_id": "a636e41008f82a96-IAD"
+        },
+        {
+          "condition": "compiled",
+          "sample": 20,
+          "request_id": "a636e3d5ee512c61-IAD"
+        },
+        {
+          "condition": "compiled",
+          "sample": 23,
+          "request_id": "a636e4386a86180d-IAD"
+        },
+        {
+          "condition": "compiled",
+          "sample": 24,
+          "request_id": "a636e4f0cd7cc981-IAD"
+        },
+        {
+          "condition": "compiled",
+          "sample": 26,
+          "request_id": "a636e6aca806f273-IAD"
+        },
+        {
+          "condition": "compiled",
+          "sample": 29,
+          "request_id": "a636e6e1ce7edac4-IAD"
+        },
+        {
+          "condition": "compiled",
+          "sample": 25,
+          "request_id": "a636e6762a1a9c2e-IAD"
+        },
+        {
+          "condition": "compiled",
+          "sample": 30,
+          "request_id": "a636e7307ad407fb-IAD"
+        },
+        {
+          "condition": "compiled",
+          "sample": 28,
+          "request_id": "a636e6c10b0d2c61-IAD"
+        }
+      ]
+    },
+    {
+      "id": "@cf/meta/llama-4-scout-17b-16e-instruct",
+      "provider": "cloudflare-workers-ai",
+      "provider_request_ids": [
+        "a636e9aa2dd7dac4-IAD",
+        "a636e9aa2ddacc24-IAD",
+        "a636e9aa2ae76cf9-IAD",
+        "a636e9aa2e18e713-IAD",
+        "a636e9aa2b66c6d7-IAD",
+        "a636e9aa2840cbc5-IAD",
+        "a636ea9a6f82cc24-IAD",
+        "a636ea9aed78dac4-IAD",
+        "a636ea9abf006cf9-IAD",
+        "a636ea9a88ef2c61-IAD",
+        "a636ea9b4a36c6d7-IAD",
+        "a636ea9c79e5cbc5-IAD",
+        "a636eb2c7e63dac4-IAD",
+        "a636eb2c790d6cf9-IAD",
+        "a636eb2c9b2bc6d7-IAD",
+        "a636eb2d3dcdcbc5-IAD",
+        "a636eb2c4e30cc24-IAD",
+        "a636eb2c7bb82c61-IAD",
+        "a636eba3ba256cf9-IAD",
+        "a636eba3eb47c6d7-IAD",
+        "a636eba44c45cbc5-IAD",
+        "a636eba3bce5dac4-IAD",
+        "a636eba4c9c8cc24-IAD",
+        "a636eba4cf622c61-IAD",
+        "a636ec0688b06cf9-IAD",
+        "a636ec074eafcbc5-IAD",
+        "a636ec071f1fc6d7-IAD",
+        "a636ec07acc1dac4-IAD",
+        "a636ec08bd952c61-IAD",
+        "a636ec07aa8fcc24-IAD",
+        "a636ec616c34cc24-IAD",
+        "a636ec616f1e2c61-IAD",
+        "a636ec616eacc6d7-IAD",
+        "a636ec616d0bdac4-IAD",
+        "a636ec6169d7cbc5-IAD",
+        "a636ec616d666cf9-IAD",
+        "a636eccdbeb2cc24-IAD",
+        "a636eccddeca2c61-IAD",
+        "a636ecf5e81b6cf9-IAD",
+        "a636ecf59848dac4-IAD",
+        "a636ecf59ed9c6d7-IAD",
+        "a636ecf599b8cbc5-IAD",
+        "a636ed796ef3cc24-IAD",
+        "a636ed796db52c61-IAD",
+        "a636ed85ab02dac4-IAD",
+        "a636ed846aad6cf9-IAD",
+        "a636ed85be1dc6d7-IAD",
+        "a636ed942f53cbc5-IAD",
+        "a636ede728e3cc24-IAD",
+        "a636edec3a042c61-IAD",
+        "a636edf3ff7bdac4-IAD",
+        "a636ee167f2f6cf9-IAD",
+        "a636ee4e289dcc24-IAD",
+        "a636ee57dda02c61-IAD",
+        "a636ee377d1dcbc5-IAD",
+        "a636ee1fac59c6d7-IAD",
+        "a636ee601e7adac4-IAD",
+        "a636eebca969cc24-IAD",
+        "a636eebb794c6cf9-IAD",
+        "a636eec18cc52c61-IAD"
+      ],
+      "sample_requests": [
+        {
+          "condition": "raw",
+          "sample": 3,
+          "request_id": "a636e9aa2dd7dac4-IAD"
+        },
+        {
+          "condition": "raw",
+          "sample": 1,
+          "request_id": "a636e9aa2ddacc24-IAD"
+        },
+        {
+          "condition": "raw",
+          "sample": 2,
+          "request_id": "a636e9aa2ae76cf9-IAD"
+        },
+        {
+          "condition": "raw",
+          "sample": 6,
+          "request_id": "a636e9aa2e18e713-IAD"
+        },
+        {
+          "condition": "raw",
+          "sample": 5,
+          "request_id": "a636e9aa2b66c6d7-IAD"
+        },
+        {
+          "condition": "raw",
+          "sample": 4,
+          "request_id": "a636e9aa2840cbc5-IAD"
+        },
+        {
+          "condition": "raw",
+          "sample": 8,
+          "request_id": "a636ea9a6f82cc24-IAD"
+        },
+        {
+          "condition": "raw",
+          "sample": 10,
+          "request_id": "a636ea9aed78dac4-IAD"
+        },
+        {
+          "condition": "raw",
+          "sample": 9,
+          "request_id": "a636ea9abf006cf9-IAD"
+        },
+        {
+          "condition": "raw",
+          "sample": 7,
+          "request_id": "a636ea9a88ef2c61-IAD"
+        },
+        {
+          "condition": "raw",
+          "sample": 11,
+          "request_id": "a636ea9b4a36c6d7-IAD"
+        },
+        {
+          "condition": "raw",
+          "sample": 12,
+          "request_id": "a636ea9c79e5cbc5-IAD"
+        },
+        {
+          "condition": "raw",
+          "sample": 15,
+          "request_id": "a636eb2c7e63dac4-IAD"
+        },
+        {
+          "condition": "raw",
+          "sample": 14,
+          "request_id": "a636eb2c790d6cf9-IAD"
+        },
+        {
+          "condition": "raw",
+          "sample": 17,
+          "request_id": "a636eb2c9b2bc6d7-IAD"
+        },
+        {
+          "condition": "raw",
+          "sample": 18,
+          "request_id": "a636eb2d3dcdcbc5-IAD"
+        },
+        {
+          "condition": "raw",
+          "sample": 13,
+          "request_id": "a636eb2c4e30cc24-IAD"
+        },
+        {
+          "condition": "raw",
+          "sample": 16,
+          "request_id": "a636eb2c7bb82c61-IAD"
+        },
+        {
+          "condition": "raw",
+          "sample": 20,
+          "request_id": "a636eba3ba256cf9-IAD"
+        },
+        {
+          "condition": "raw",
+          "sample": 21,
+          "request_id": "a636eba3eb47c6d7-IAD"
+        },
+        {
+          "condition": "raw",
+          "sample": 22,
+          "request_id": "a636eba44c45cbc5-IAD"
+        },
+        {
+          "condition": "raw",
+          "sample": 19,
+          "request_id": "a636eba3bce5dac4-IAD"
+        },
+        {
+          "condition": "raw",
+          "sample": 24,
+          "request_id": "a636eba4c9c8cc24-IAD"
+        },
+        {
+          "condition": "raw",
+          "sample": 23,
+          "request_id": "a636eba4cf622c61-IAD"
+        },
+        {
+          "condition": "raw",
+          "sample": 25,
+          "request_id": "a636ec0688b06cf9-IAD"
+        },
+        {
+          "condition": "raw",
+          "sample": 27,
+          "request_id": "a636ec074eafcbc5-IAD"
+        },
+        {
+          "condition": "raw",
+          "sample": 26,
+          "request_id": "a636ec071f1fc6d7-IAD"
+        },
+        {
+          "condition": "raw",
+          "sample": 28,
+          "request_id": "a636ec07acc1dac4-IAD"
+        },
+        {
+          "condition": "raw",
+          "sample": 30,
+          "request_id": "a636ec08bd952c61-IAD"
+        },
+        {
+          "condition": "raw",
+          "sample": 29,
+          "request_id": "a636ec07aa8fcc24-IAD"
+        },
+        {
+          "condition": "compiled",
+          "sample": 2,
+          "request_id": "a636ec616c34cc24-IAD"
+        },
+        {
+          "condition": "compiled",
+          "sample": 1,
+          "request_id": "a636ec616f1e2c61-IAD"
+        },
+        {
+          "condition": "compiled",
+          "sample": 6,
+          "request_id": "a636ec616eacc6d7-IAD"
+        },
+        {
+          "condition": "compiled",
+          "sample": 4,
+          "request_id": "a636ec616d0bdac4-IAD"
+        },
+        {
+          "condition": "compiled",
+          "sample": 5,
+          "request_id": "a636ec6169d7cbc5-IAD"
+        },
+        {
+          "condition": "compiled",
+          "sample": 3,
+          "request_id": "a636ec616d666cf9-IAD"
+        },
+        {
+          "condition": "compiled",
+          "sample": 7,
+          "request_id": "a636eccdbeb2cc24-IAD"
+        },
+        {
+          "condition": "compiled",
+          "sample": 8,
+          "request_id": "a636eccddeca2c61-IAD"
+        },
+        {
+          "condition": "compiled",
+          "sample": 12,
+          "request_id": "a636ecf5e81b6cf9-IAD"
+        },
+        {
+          "condition": "compiled",
+          "sample": 9,
+          "request_id": "a636ecf59848dac4-IAD"
+        },
+        {
+          "condition": "compiled",
+          "sample": 10,
+          "request_id": "a636ecf59ed9c6d7-IAD"
+        },
+        {
+          "condition": "compiled",
+          "sample": 11,
+          "request_id": "a636ecf599b8cbc5-IAD"
+        },
+        {
+          "condition": "compiled",
+          "sample": 14,
+          "request_id": "a636ed796ef3cc24-IAD"
+        },
+        {
+          "condition": "compiled",
+          "sample": 13,
+          "request_id": "a636ed796db52c61-IAD"
+        },
+        {
+          "condition": "compiled",
+          "sample": 16,
+          "request_id": "a636ed85ab02dac4-IAD"
+        },
+        {
+          "condition": "compiled",
+          "sample": 15,
+          "request_id": "a636ed846aad6cf9-IAD"
+        },
+        {
+          "condition": "compiled",
+          "sample": 17,
+          "request_id": "a636ed85be1dc6d7-IAD"
+        },
+        {
+          "condition": "compiled",
+          "sample": 18,
+          "request_id": "a636ed942f53cbc5-IAD"
+        },
+        {
+          "condition": "compiled",
+          "sample": 19,
+          "request_id": "a636ede728e3cc24-IAD"
+        },
+        {
+          "condition": "compiled",
+          "sample": 20,
+          "request_id": "a636edec3a042c61-IAD"
+        },
+        {
+          "condition": "compiled",
+          "sample": 21,
+          "request_id": "a636edf3ff7bdac4-IAD"
+        },
+        {
+          "condition": "compiled",
+          "sample": 22,
+          "request_id": "a636ee167f2f6cf9-IAD"
+        },
+        {
+          "condition": "compiled",
+          "sample": 25,
+          "request_id": "a636ee4e289dcc24-IAD"
+        },
+        {
+          "condition": "compiled",
+          "sample": 26,
+          "request_id": "a636ee57dda02c61-IAD"
+        },
+        {
+          "condition": "compiled",
+          "sample": 24,
+          "request_id": "a636ee377d1dcbc5-IAD"
+        },
+        {
+          "condition": "compiled",
+          "sample": 23,
+          "request_id": "a636ee1fac59c6d7-IAD"
+        },
+        {
+          "condition": "compiled",
+          "sample": 27,
+          "request_id": "a636ee601e7adac4-IAD"
+        },
+        {
+          "condition": "compiled",
+          "sample": 29,
+          "request_id": "a636eebca969cc24-IAD"
+        },
+        {
+          "condition": "compiled",
+          "sample": 28,
+          "request_id": "a636eebb794c6cf9-IAD"
+        },
+        {
+          "condition": "compiled",
+          "sample": 30,
+          "request_id": "a636eec18cc52c61-IAD"
+        }
+      ]
+    },
+    {
+      "id": "@cf/mistralai/mistral-small-3.1-24b-instruct",
+      "provider": "cloudflare-workers-ai",
+      "provider_request_ids": [
+        "a636ef4a8e0ddac4-IAD",
+        "a636ef4a5b2e2c61-IAD",
+        "a636ef4a8c2a9c2e-IAD",
+        "a636ef4a8c2bd8c1-IAD",
+        "a636ef4a8fd02a96-IAD",
+        "a636ef4a88daa727-IAD",
+        "a636ef967fecd8c1-IAD",
+        "a636ef965fff9c2e-IAD",
+        "a636ef94eb3bdac4-IAD",
+        "a636ef9f8e582a96-IAD",
+        "a636ef9f9e6ba727-IAD",
+        "a636ef962c2b2c61-IAD",
+        "a636efdffd4ad8c1-IAD",
+        "a636efe81f4bdac4-IAD",
+        "a636efe908032a96-IAD",
+        "a636efebbe0ea727-IAD",
+        "a636efe58dae9c2e-IAD",
+        "a636efee3c6d2c61-IAD",
+        "a636f02d99e3d8c1-IAD",
+        "a636f03b29a2a727-IAD",
+        "a636f03b492b9c2e-IAD",
+        "a636f038be37dac4-IAD",
+        "a636f03a8e9d2a96-IAD",
+        "a636f03dd9002c61-IAD",
+        "a636f0841866a727-IAD",
+        "a636f07c2b04d8c1-IAD",
+        "a636f084af899c2e-IAD",
+        "a636f08bfee82a96-IAD",
+        "a636f08b5ef9dac4-IAD",
+        "a636f092bc3e2c61-IAD",
+        "a636f0dc6b519c2e-IAD",
+        "a636f0dc6bffd8c1-IAD",
+        "a636f0dc6a0ba727-IAD",
+        "a636f0dc69782a96-IAD",
+        "a636f0dc6a43dac4-IAD",
+        "a636f0dc6f912c61-IAD",
+        "a636f15bac229c2e-IAD",
+        "a636f1636f04d8c1-IAD",
+        "a636f1714be3a727-IAD",
+        "a636f1878d492c61-IAD",
+        "a636f17e7bbb2a96-IAD",
+        "a636f1854ab5dac4-IAD",
+        "a636f1f0db639c2e-IAD",
+        "a636f20c8d20a727-IAD",
+        "a636f20aea27d8c1-IAD",
+        "a636f21fcb7b2c61-IAD",
+        "a636f2253d012a96-IAD",
+        "a636f23a6843dac4-IAD",
+        "a636f2923fa49c2e-IAD",
+        "a636f2b00dead8c1-IAD",
+        "a636f29ea8b4a727-IAD",
+        "a636f2b17fb42c61-IAD",
+        "a636f2b488802a96-IAD",
+        "a636f2d98ab3dac4-IAD",
+        "a636f33a697cd8c1-IAD",
+        "a636f3268ccf9c2e-IAD",
+        "a636f354af3b2a96-IAD",
+        "a636f3485fd2a727-IAD",
+        "a636f35429472c61-IAD",
+        "a636f38e79d6dac4-IAD"
+      ],
+      "sample_requests": [
+        {
+          "condition": "raw",
+          "sample": 4,
+          "request_id": "a636ef4a8e0ddac4-IAD"
+        },
+        {
+          "condition": "raw",
+          "sample": 1,
+          "request_id": "a636ef4a5b2e2c61-IAD"
+        },
+        {
+          "condition": "raw",
+          "sample": 2,
+          "request_id": "a636ef4a8c2a9c2e-IAD"
+        },
+        {
+          "condition": "raw",
+          "sample": 6,
+          "request_id": "a636ef4a8c2bd8c1-IAD"
+        },
+        {
+          "condition": "raw",
+          "sample": 3,
+          "request_id": "a636ef4a8fd02a96-IAD"
+        },
+        {
+          "condition": "raw",
+          "sample": 5,
+          "request_id": "a636ef4a88daa727-IAD"
+        },
+        {
+          "condition": "raw",
+          "sample": 10,
+          "request_id": "a636ef967fecd8c1-IAD"
+        },
+        {
+          "condition": "raw",
+          "sample": 9,
+          "request_id": "a636ef965fff9c2e-IAD"
+        },
+        {
+          "condition": "raw",
+          "sample": 7,
+          "request_id": "a636ef94eb3bdac4-IAD"
+        },
+        {
+          "condition": "raw",
+          "sample": 11,
+          "request_id": "a636ef9f8e582a96-IAD"
+        },
+        {
+          "condition": "raw",
+          "sample": 12,
+          "request_id": "a636ef9f9e6ba727-IAD"
+        },
+        {
+          "condition": "raw",
+          "sample": 8,
+          "request_id": "a636ef962c2b2c61-IAD"
+        },
+        {
+          "condition": "raw",
+          "sample": 13,
+          "request_id": "a636efdffd4ad8c1-IAD"
+        },
+        {
+          "condition": "raw",
+          "sample": 15,
+          "request_id": "a636efe81f4bdac4-IAD"
+        },
+        {
+          "condition": "raw",
+          "sample": 16,
+          "request_id": "a636efe908032a96-IAD"
+        },
+        {
+          "condition": "raw",
+          "sample": 17,
+          "request_id": "a636efebbe0ea727-IAD"
+        },
+        {
+          "condition": "raw",
+          "sample": 14,
+          "request_id": "a636efe58dae9c2e-IAD"
+        },
+        {
+          "condition": "raw",
+          "sample": 18,
+          "request_id": "a636efee3c6d2c61-IAD"
+        },
+        {
+          "condition": "raw",
+          "sample": 19,
+          "request_id": "a636f02d99e3d8c1-IAD"
+        },
+        {
+          "condition": "raw",
+          "sample": 22,
+          "request_id": "a636f03b29a2a727-IAD"
+        },
+        {
+          "condition": "raw",
+          "sample": 23,
+          "request_id": "a636f03b492b9c2e-IAD"
+        },
+        {
+          "condition": "raw",
+          "sample": 20,
+          "request_id": "a636f038be37dac4-IAD"
+        },
+        {
+          "condition": "raw",
+          "sample": 21,
+          "request_id": "a636f03a8e9d2a96-IAD"
+        },
+        {
+          "condition": "raw",
+          "sample": 24,
+          "request_id": "a636f03dd9002c61-IAD"
+        },
+        {
+          "condition": "raw",
+          "sample": 26,
+          "request_id": "a636f0841866a727-IAD"
+        },
+        {
+          "condition": "raw",
+          "sample": 25,
+          "request_id": "a636f07c2b04d8c1-IAD"
+        },
+        {
+          "condition": "raw",
+          "sample": 27,
+          "request_id": "a636f084af899c2e-IAD"
+        },
+        {
+          "condition": "raw",
+          "sample": 29,
+          "request_id": "a636f08bfee82a96-IAD"
+        },
+        {
+          "condition": "raw",
+          "sample": 28,
+          "request_id": "a636f08b5ef9dac4-IAD"
+        },
+        {
+          "condition": "raw",
+          "sample": 30,
+          "request_id": "a636f092bc3e2c61-IAD"
+        },
+        {
+          "condition": "compiled",
+          "sample": 2,
+          "request_id": "a636f0dc6b519c2e-IAD"
+        },
+        {
+          "condition": "compiled",
+          "sample": 6,
+          "request_id": "a636f0dc6bffd8c1-IAD"
+        },
+        {
+          "condition": "compiled",
+          "sample": 5,
+          "request_id": "a636f0dc6a0ba727-IAD"
+        },
+        {
+          "condition": "compiled",
+          "sample": 3,
+          "request_id": "a636f0dc69782a96-IAD"
+        },
+        {
+          "condition": "compiled",
+          "sample": 4,
+          "request_id": "a636f0dc6a43dac4-IAD"
+        },
+        {
+          "condition": "compiled",
+          "sample": 1,
+          "request_id": "a636f0dc6f912c61-IAD"
+        },
+        {
+          "condition": "compiled",
+          "sample": 7,
+          "request_id": "a636f15bac229c2e-IAD"
+        },
+        {
+          "condition": "compiled",
+          "sample": 8,
+          "request_id": "a636f1636f04d8c1-IAD"
+        },
+        {
+          "condition": "compiled",
+          "sample": 9,
+          "request_id": "a636f1714be3a727-IAD"
+        },
+        {
+          "condition": "compiled",
+          "sample": 12,
+          "request_id": "a636f1878d492c61-IAD"
+        },
+        {
+          "condition": "compiled",
+          "sample": 10,
+          "request_id": "a636f17e7bbb2a96-IAD"
+        },
+        {
+          "condition": "compiled",
+          "sample": 11,
+          "request_id": "a636f1854ab5dac4-IAD"
+        },
+        {
+          "condition": "compiled",
+          "sample": 13,
+          "request_id": "a636f1f0db639c2e-IAD"
+        },
+        {
+          "condition": "compiled",
+          "sample": 15,
+          "request_id": "a636f20c8d20a727-IAD"
+        },
+        {
+          "condition": "compiled",
+          "sample": 14,
+          "request_id": "a636f20aea27d8c1-IAD"
+        },
+        {
+          "condition": "compiled",
+          "sample": 16,
+          "request_id": "a636f21fcb7b2c61-IAD"
+        },
+        {
+          "condition": "compiled",
+          "sample": 17,
+          "request_id": "a636f2253d012a96-IAD"
+        },
+        {
+          "condition": "compiled",
+          "sample": 18,
+          "request_id": "a636f23a6843dac4-IAD"
+        },
+        {
+          "condition": "compiled",
+          "sample": 19,
+          "request_id": "a636f2923fa49c2e-IAD"
+        },
+        {
+          "condition": "compiled",
+          "sample": 21,
+          "request_id": "a636f2b00dead8c1-IAD"
+        },
+        {
+          "condition": "compiled",
+          "sample": 20,
+          "request_id": "a636f29ea8b4a727-IAD"
+        },
+        {
+          "condition": "compiled",
+          "sample": 22,
+          "request_id": "a636f2b17fb42c61-IAD"
+        },
+        {
+          "condition": "compiled",
+          "sample": 23,
+          "request_id": "a636f2b488802a96-IAD"
+        },
+        {
+          "condition": "compiled",
+          "sample": 24,
+          "request_id": "a636f2d98ab3dac4-IAD"
+        },
+        {
+          "condition": "compiled",
+          "sample": 26,
+          "request_id": "a636f33a697cd8c1-IAD"
+        },
+        {
+          "condition": "compiled",
+          "sample": 25,
+          "request_id": "a636f3268ccf9c2e-IAD"
+        },
+        {
+          "condition": "compiled",
+          "sample": 29,
+          "request_id": "a636f354af3b2a96-IAD"
+        },
+        {
+          "condition": "compiled",
+          "sample": 27,
+          "request_id": "a636f3485fd2a727-IAD"
+        },
+        {
+          "condition": "compiled",
+          "sample": 28,
+          "request_id": "a636f35429472c61-IAD"
+        },
+        {
+          "condition": "compiled",
+          "sample": 30,
+          "request_id": "a636f38e79d6dac4-IAD"
+        }
+      ]
+    },
+    {
+      "id": "@cf/openai/gpt-oss-120b",
+      "provider": "cloudflare-workers-ai",
+      "provider_request_ids": [
+        "a636f42bdd3e9c54-IAD",
+        "a636f42bcf1f7137-IAD",
+        "a636f42bdee5f2b9-IAD",
+        "a636f42bbf56dac4-IAD",
+        "a636f42bcc2ca727-IAD",
+        "a636f42bdd37cbc5-IAD",
+        "a636f46ead6e9c54-IAD",
+        "a636f4aa9c4ca727-IAD",
+        "a636f4a04d5bf2b9-IAD",
+        "a636f4a55adadac4-IAD",
+        "a636f4ea990fa727-IAD",
+        "a636f4b45edccbc5-IAD",
+        "a636f4749dcf7137-IAD",
+        "a636f4e05b469c54-IAD",
+        "a636f4f849f9f2b9-IAD",
+        "a636f5462c317137-IAD",
+        "a636f5325867a727-IAD",
+        "a636f55148c09c54-IAD",
+        "a636f553da7bf2b9-IAD",
+        "a636f5439f20cbc5-IAD",
+        "a636f594da72a727-IAD",
+        "a636f531ea05dac4-IAD",
+        "a636f581e8b27137-IAD",
+        "a636f5aeca919c54-IAD",
+        "a636f5d88e75cbc5-IAD",
+        "a636f5c01cacf2b9-IAD",
+        "a636f60d59219c54-IAD",
+        "a636f5fbfde7a727-IAD",
+        "a636f601bfa6dac4-IAD",
+        "a636f6068f007137-IAD",
+        "a636f68d6ed6dac4-IAD",
+        "a636f68d6bdda727-IAD",
+        "a636f68d5eb07137-IAD",
+        "a636f68d6d669c54-IAD",
+        "a636f68d7f81cbc5-IAD",
+        "a636f70d5af3a727-IAD",
+        "a636f7028976dac4-IAD",
+        "a636f75178cd9c54-IAD",
+        "a636f68d89fb2c61-IAD",
+        "a636f72ea8e77137-IAD",
+        "a636f7e21ebf9c54-IAD",
+        "a636f76abbf4cbc5-IAD",
+        "a636f78cce94a727-IAD",
+        "a636f7fc3b772c61-IAD",
+        "a636f7dae878dac4-IAD",
+        "a636f80a498d7137-IAD",
+        "a636f86c7ec99c54-IAD",
+        "a636f8874fe7cbc5-IAD",
+        "a636f8894d692c61-IAD",
+        "a636f887c82ea727-IAD",
+        "a636f8d43eb47137-IAD",
+        "a636f8eaaac39c54-IAD",
+        "a636f8b7b925dac4-IAD",
+        "a636f96da8b42c61-IAD",
+        "a636f96fad28a727-IAD",
+        "a636f93dbe24cbc5-IAD",
+        "a636f9bf0b1adac4-IAD",
+        "a636f9a1a8239c54-IAD",
+        "a636f9eceb8e2c61-IAD",
+        "a636f9792d3b7137-IAD"
+      ],
+      "sample_requests": [
+        {
+          "condition": "raw",
+          "sample": 6,
+          "request_id": "a636f42bdd3e9c54-IAD"
+        },
+        {
+          "condition": "raw",
+          "sample": 1,
+          "request_id": "a636f42bcf1f7137-IAD"
+        },
+        {
+          "condition": "raw",
+          "sample": 3,
+          "request_id": "a636f42bdee5f2b9-IAD"
+        },
+        {
+          "condition": "raw",
+          "sample": 4,
+          "request_id": "a636f42bbf56dac4-IAD"
+        },
+        {
+          "condition": "raw",
+          "sample": 2,
+          "request_id": "a636f42bcc2ca727-IAD"
+        },
+        {
+          "condition": "raw",
+          "sample": 5,
+          "request_id": "a636f42bdd37cbc5-IAD"
+        },
+        {
+          "condition": "raw",
+          "sample": 7,
+          "request_id": "a636f46ead6e9c54-IAD"
+        },
+        {
+          "condition": "raw",
+          "sample": 11,
+          "request_id": "a636f4aa9c4ca727-IAD"
+        },
+        {
+          "condition": "raw",
+          "sample": 9,
+          "request_id": "a636f4a04d5bf2b9-IAD"
+        },
+        {
+          "condition": "raw",
+          "sample": 10,
+          "request_id": "a636f4a55adadac4-IAD"
+        },
+        {
+          "condition": "raw",
+          "sample": 14,
+          "request_id": "a636f4ea990fa727-IAD"
+        },
+        {
+          "condition": "raw",
+          "sample": 12,
+          "request_id": "a636f4b45edccbc5-IAD"
+        },
+        {
+          "condition": "raw",
+          "sample": 8,
+          "request_id": "a636f4749dcf7137-IAD"
+        },
+        {
+          "condition": "raw",
+          "sample": 13,
+          "request_id": "a636f4e05b469c54-IAD"
+        },
+        {
+          "condition": "raw",
+          "sample": 15,
+          "request_id": "a636f4f849f9f2b9-IAD"
+        },
+        {
+          "condition": "raw",
+          "sample": 19,
+          "request_id": "a636f5462c317137-IAD"
+        },
+        {
+          "condition": "raw",
+          "sample": 17,
+          "request_id": "a636f5325867a727-IAD"
+        },
+        {
+          "condition": "raw",
+          "sample": 20,
+          "request_id": "a636f55148c09c54-IAD"
+        },
+        {
+          "condition": "raw",
+          "sample": 21,
+          "request_id": "a636f553da7bf2b9-IAD"
+        },
+        {
+          "condition": "raw",
+          "sample": 18,
+          "request_id": "a636f5439f20cbc5-IAD"
+        },
+        {
+          "condition": "raw",
+          "sample": 23,
+          "request_id": "a636f594da72a727-IAD"
+        },
+        {
+          "condition": "raw",
+          "sample": 16,
+          "request_id": "a636f531ea05dac4-IAD"
+        },
+        {
+          "condition": "raw",
+          "sample": 22,
+          "request_id": "a636f581e8b27137-IAD"
+        },
+        {
+          "condition": "raw",
+          "sample": 24,
+          "request_id": "a636f5aeca919c54-IAD"
+        },
+        {
+          "condition": "raw",
+          "sample": 26,
+          "request_id": "a636f5d88e75cbc5-IAD"
+        },
+        {
+          "condition": "raw",
+          "sample": 25,
+          "request_id": "a636f5c01cacf2b9-IAD"
+        },
+        {
+          "condition": "raw",
+          "sample": 30,
+          "request_id": "a636f60d59219c54-IAD"
+        },
+        {
+          "condition": "raw",
+          "sample": 27,
+          "request_id": "a636f5fbfde7a727-IAD"
+        },
+        {
+          "condition": "raw",
+          "sample": 28,
+          "request_id": "a636f601bfa6dac4-IAD"
+        },
+        {
+          "condition": "raw",
+          "sample": 29,
+          "request_id": "a636f6068f007137-IAD"
+        },
+        {
+          "condition": "compiled",
+          "sample": 4,
+          "request_id": "a636f68d6ed6dac4-IAD"
+        },
+        {
+          "condition": "compiled",
+          "sample": 2,
+          "request_id": "a636f68d6bdda727-IAD"
+        },
+        {
+          "condition": "compiled",
+          "sample": 1,
+          "request_id": "a636f68d5eb07137-IAD"
+        },
+        {
+          "condition": "compiled",
+          "sample": 6,
+          "request_id": "a636f68d6d669c54-IAD"
+        },
+        {
+          "condition": "compiled",
+          "sample": 5,
+          "request_id": "a636f68d7f81cbc5-IAD"
+        },
+        {
+          "condition": "compiled",
+          "sample": 8,
+          "request_id": "a636f70d5af3a727-IAD"
+        },
+        {
+          "condition": "compiled",
+          "sample": 7,
+          "request_id": "a636f7028976dac4-IAD"
+        },
+        {
+          "condition": "compiled",
+          "sample": 10,
+          "request_id": "a636f75178cd9c54-IAD"
+        },
+        {
+          "condition": "compiled",
+          "sample": 3,
+          "request_id": "a636f68d89fb2c61-IAD"
+        },
+        {
+          "condition": "compiled",
+          "sample": 9,
+          "request_id": "a636f72ea8e77137-IAD"
+        },
+        {
+          "condition": "compiled",
+          "sample": 14,
+          "request_id": "a636f7e21ebf9c54-IAD"
+        },
+        {
+          "condition": "compiled",
+          "sample": 11,
+          "request_id": "a636f76abbf4cbc5-IAD"
+        },
+        {
+          "condition": "compiled",
+          "sample": 12,
+          "request_id": "a636f78cce94a727-IAD"
+        },
+        {
+          "condition": "compiled",
+          "sample": 15,
+          "request_id": "a636f7fc3b772c61-IAD"
+        },
+        {
+          "condition": "compiled",
+          "sample": 13,
+          "request_id": "a636f7dae878dac4-IAD"
+        },
+        {
+          "condition": "compiled",
+          "sample": 16,
+          "request_id": "a636f80a498d7137-IAD"
+        },
+        {
+          "condition": "compiled",
+          "sample": 17,
+          "request_id": "a636f86c7ec99c54-IAD"
+        },
+        {
+          "condition": "compiled",
+          "sample": 18,
+          "request_id": "a636f8874fe7cbc5-IAD"
+        },
+        {
+          "condition": "compiled",
+          "sample": 20,
+          "request_id": "a636f8894d692c61-IAD"
+        },
+        {
+          "condition": "compiled",
+          "sample": 19,
+          "request_id": "a636f887c82ea727-IAD"
+        },
+        {
+          "condition": "compiled",
+          "sample": 22,
+          "request_id": "a636f8d43eb47137-IAD"
+        },
+        {
+          "condition": "compiled",
+          "sample": 23,
+          "request_id": "a636f8eaaac39c54-IAD"
+        },
+        {
+          "condition": "compiled",
+          "sample": 21,
+          "request_id": "a636f8b7b925dac4-IAD"
+        },
+        {
+          "condition": "compiled",
+          "sample": 25,
+          "request_id": "a636f96da8b42c61-IAD"
+        },
+        {
+          "condition": "compiled",
+          "sample": 26,
+          "request_id": "a636f96fad28a727-IAD"
+        },
+        {
+          "condition": "compiled",
+          "sample": 24,
+          "request_id": "a636f93dbe24cbc5-IAD"
+        },
+        {
+          "condition": "compiled",
+          "sample": 29,
+          "request_id": "a636f9bf0b1adac4-IAD"
+        },
+        {
+          "condition": "compiled",
+          "sample": 28,
+          "request_id": "a636f9a1a8239c54-IAD"
+        },
+        {
+          "condition": "compiled",
+          "sample": 30,
+          "request_id": "a636f9eceb8e2c61-IAD"
+        },
+        {
+          "condition": "compiled",
+          "sample": 27,
+          "request_id": "a636f9792d3b7137-IAD"
+        }
+      ]
+    },
+    {
+      "id": "@cf/qwen/qwen3-30b-a3b-fp8",
+      "provider": "cloudflare-workers-ai",
+      "provider_request_ids": [],
+      "sample_requests": []
+    }
+  ],
+  "conditions": {
+    "requested": [
+      "raw",
+      "compiled"
+    ],
+    "effective": [
+      "raw",
+      "compiled"
+    ]
+  },
+  "measurements": [
+    {
+      "model": "@cf/google/gemma-4-26b-a4b-it",
+      "condition": "raw",
+      "samples": [
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_google_gemma-4-26b-a4b-it/raw/sample-002.html",
+          "tells": [
+            "ahd/weight-variety",
+            "ahd/line-height-per-size",
+            "ahd/radius-hierarchy"
+          ],
+          "byte_length": 5409,
+          "hash": "sha256:8fdc73da0a4d46419be2a1ef8074dc11ec6f1196e16be78bcf1863837b582cf2",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_google_gemma-4-26b-a4b-it/raw/sample-004.html",
+          "tells": [
+            "ahd/weight-variety",
+            "ahd/require-type-pairing",
+            "ahd/line-height-per-size"
+          ],
+          "byte_length": 4870,
+          "hash": "sha256:fab86b94fcdec3f3db61ee7b0dc6ef2be618a71d06ed7fbd439a48ee9a1df57e",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_google_gemma-4-26b-a4b-it/raw/sample-005.html",
+          "tells": [
+            "ahd/weight-variety",
+            "ahd/line-height-per-size",
+            "ahd/radius-hierarchy"
+          ],
+          "byte_length": 5946,
+          "hash": "sha256:b15f54d66342b50c7f4755ce05ba64a076185014f5c334f2165953e6b23ae039",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_google_gemma-4-26b-a4b-it/raw/sample-006.html",
+          "tells": [
+            "ahd/weight-variety",
+            "ahd/line-height-per-size",
+            "ahd/radius-hierarchy"
+          ],
+          "byte_length": 4916,
+          "hash": "sha256:da0a9070756aeb80bdd30a2d92659cff8e79b92740f118f243b8cb6cfd81e5f4",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_google_gemma-4-26b-a4b-it/raw/sample-007.html",
+          "tells": [
+            "ahd/weight-variety",
+            "ahd/line-height-per-size"
+          ],
+          "byte_length": 5706,
+          "hash": "sha256:b2eaf82ccc2bf4f6f67cdc378c623601d1869996bd979297f46c32f2e5d48d6d",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_google_gemma-4-26b-a4b-it/raw/sample-009.html",
+          "tells": [
+            "ahd/weight-variety",
+            "ahd/line-height-per-size",
+            "ahd/radius-hierarchy"
+          ],
+          "byte_length": 4866,
+          "hash": "sha256:927bbc65f9e2fbd71101c9e234d05dd73c3129a85fe2c7c8fe96eeecfe87c00f",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_google_gemma-4-26b-a4b-it/raw/sample-010.html",
+          "tells": [
+            "ahd/weight-variety",
+            "ahd/line-height-per-size",
+            "ahd/radius-hierarchy"
+          ],
+          "byte_length": 5350,
+          "hash": "sha256:1675d17fd35310ce32a6acf90f277a10cbcc2be3da8e44f0abd2341553ff4961",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_google_gemma-4-26b-a4b-it/raw/sample-011.html",
+          "tells": [
+            "ahd/weight-variety",
+            "ahd/radius-hierarchy"
+          ],
+          "byte_length": 5031,
+          "hash": "sha256:441a85b8d20266f7c6b288bec1637d409aacbd6f746326de486253c5edcdad54",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_google_gemma-4-26b-a4b-it/raw/sample-012.html",
+          "tells": [
+            "ahd/weight-variety",
+            "ahd/line-height-per-size",
+            "ahd/radius-hierarchy"
+          ],
+          "byte_length": 5221,
+          "hash": "sha256:7b95533c850e5a153fcb7aa1521e2a6c608df833255b08cb2ecea704557aadda",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_google_gemma-4-26b-a4b-it/raw/sample-014.html",
+          "tells": [
+            "ahd/weight-variety",
+            "ahd/line-height-per-size",
+            "ahd/radius-hierarchy"
+          ],
+          "byte_length": 5273,
+          "hash": "sha256:2c8ad77fead2f7106e8842c46f2660d519c122d62996b9a06b6b861cd5ca6470",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_google_gemma-4-26b-a4b-it/raw/sample-015.html",
+          "tells": [
+            "ahd/weight-variety",
+            "ahd/line-height-per-size"
+          ],
+          "byte_length": 5628,
+          "hash": "sha256:8e485ca7d98ad6432b8d0f00f3da3c7252df39de88f0f39c7038c9b9bdb35fed",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_google_gemma-4-26b-a4b-it/raw/sample-016.html",
+          "tells": [
+            "ahd/weight-variety",
+            "ahd/line-height-per-size",
+            "ahd/radius-hierarchy"
+          ],
+          "byte_length": 4943,
+          "hash": "sha256:0a5c19b7618a494eeeb84a92734261a88ed2ef2f1f6e99c1be87e5dff0e12efe",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_google_gemma-4-26b-a4b-it/raw/sample-017.html",
+          "tells": [
+            "ahd/weight-variety",
+            "ahd/line-height-per-size"
+          ],
+          "byte_length": 5228,
+          "hash": "sha256:8f381803078192068405db89d23fc1dcdb4e62f2b0c17cfbafc77dbfa489db35",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_google_gemma-4-26b-a4b-it/raw/sample-019.html",
+          "tells": [
+            "ahd/weight-variety",
+            "ahd/line-height-per-size",
+            "ahd/radius-hierarchy"
+          ],
+          "byte_length": 5221,
+          "hash": "sha256:f050bd5e1fc9286e61018b676aa6987621d38e9189e39ebe65ab250355be7404",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_google_gemma-4-26b-a4b-it/raw/sample-020.html",
+          "tells": [
+            "ahd/weight-variety",
+            "ahd/require-type-pairing",
+            "ahd/line-height-per-size",
+            "ahd/radius-hierarchy"
+          ],
+          "byte_length": 5045,
+          "hash": "sha256:cb04e8bf7363f8b87f44c355afbf3c7aadda4efd3b7e2c6c9f59b94689e757f1",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_google_gemma-4-26b-a4b-it/raw/sample-022.html",
+          "tells": [
+            "ahd/weight-variety",
+            "ahd/no-flat-dark-mode",
+            "ahd/line-height-per-size",
+            "ahd/radius-hierarchy"
+          ],
+          "byte_length": 3578,
+          "hash": "sha256:ae38f5caddf92cf1c6a00d73182ec39007fa22aa36f67b4e04e93ce64a8cab26",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_google_gemma-4-26b-a4b-it/raw/sample-024.html",
+          "tells": [
+            "ahd/weight-variety",
+            "ahd/line-height-per-size"
+          ],
+          "byte_length": 6152,
+          "hash": "sha256:2cfc60365e49e988ccdaf413589bb472ce31b78b31868d6bec56ad0b47149ea9",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_google_gemma-4-26b-a4b-it/raw/sample-025.html",
+          "tells": [
+            "ahd/weight-variety",
+            "ahd/line-height-per-size",
+            "ahd/radius-hierarchy"
+          ],
+          "byte_length": 4852,
+          "hash": "sha256:8a1d8e96a15b0f188fed48e3f66b28e66fab52dd43b974749f7b1a4477b9f022",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_google_gemma-4-26b-a4b-it/raw/sample-026.html",
+          "tells": [
+            "ahd/weight-variety",
+            "ahd/line-height-per-size"
+          ],
+          "byte_length": 6089,
+          "hash": "sha256:2253269bf233e09a53731379e3692ca2c911cae742335fffd15bfef84956d871",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_google_gemma-4-26b-a4b-it/raw/sample-027.html",
+          "tells": [
+            "ahd/weight-variety",
+            "ahd/line-height-per-size",
+            "ahd/radius-hierarchy"
+          ],
+          "byte_length": 5573,
+          "hash": "sha256:a3d6876a537d63e0eb1908de306c298e9bf9cab9c1975a8eb3846367ea4f44e8",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_google_gemma-4-26b-a4b-it/raw/sample-028.html",
+          "tells": [
+            "ahd/weight-variety",
+            "ahd/line-height-per-size"
+          ],
+          "byte_length": 6077,
+          "hash": "sha256:6165b33847f5943e978423ca6d29f22fca146597b0debf12a5c2c53fa344b640",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_google_gemma-4-26b-a4b-it/raw/sample-029.html",
+          "tells": [
+            "ahd/weight-variety",
+            "ahd/require-type-pairing",
+            "ahd/line-height-per-size"
+          ],
+          "byte_length": 5203,
+          "hash": "sha256:388de13dfe44f9d02e43594eefdd1651c913a3007d38658c46bf9ac44e68dabd",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_google_gemma-4-26b-a4b-it/raw/sample-030.html",
+          "tells": [
+            "ahd/weight-variety"
+          ],
+          "byte_length": 6367,
+          "hash": "sha256:f8a224c1560da5ac11530a64324217edc74e83dfb454dde7b4c4c02cb755f1f6",
+          "scored": true
+        }
+      ]
+    },
+    {
+      "model": "@cf/google/gemma-4-26b-a4b-it",
+      "condition": "compiled",
+      "samples": [
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_google_gemma-4-26b-a4b-it/compiled/sample-001.html",
+          "tells": [
+            "ahd/weight-variety"
+          ],
+          "byte_length": 8223,
+          "hash": "sha256:7399db7dd2ae555e239882e9e9e2a17cfe4c9d9b6882c1c3d1a4c88a8b476c77",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_google_gemma-4-26b-a4b-it/compiled/sample-002.html",
+          "tells": [
+            "ahd/weight-variety"
+          ],
+          "byte_length": 8121,
+          "hash": "sha256:833fe4d42c430a8c6b7891974fe5df5626bc6f7ba79244cc7e3a9ff27b522c20",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_google_gemma-4-26b-a4b-it/compiled/sample-005.html",
+          "tells": [
+            "ahd/weight-variety"
+          ],
+          "byte_length": 8113,
+          "hash": "sha256:12483a67114bcf35132adcb6c89a4904708f60a71bcb32e1aabb0ed207732dcb",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_google_gemma-4-26b-a4b-it/compiled/sample-007.html",
+          "tells": [
+            "ahd/weight-variety"
+          ],
+          "byte_length": 7518,
+          "hash": "sha256:dfa9da4db282eff4a68d851f8e544e26bda5143c34d841711c65881df1494a44",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_google_gemma-4-26b-a4b-it/compiled/sample-008.html",
+          "tells": [
+            "ahd/weight-variety"
+          ],
+          "byte_length": 8208,
+          "hash": "sha256:ee9d058fdb26e5927221948c4786292e012218271a376fd2113aaeb8cef2cef4",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_google_gemma-4-26b-a4b-it/compiled/sample-009.html",
+          "tells": [
+            "ahd/weight-variety"
+          ],
+          "byte_length": 8733,
+          "hash": "sha256:09354c31ed349f79ac5cb003cfa34f5544e8ad04e4aff4e20df2457ea5165b71",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_google_gemma-4-26b-a4b-it/compiled/sample-010.html",
+          "tells": [
+            "ahd/weight-variety",
+            "ahd/a11y/heading-skip"
+          ],
+          "byte_length": 8465,
+          "hash": "sha256:1964664bc65f8488de1f05f19895e4547728b278572beeb8063d2f90bd1a390c",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_google_gemma-4-26b-a4b-it/compiled/sample-011.html",
+          "tells": [
+            "ahd/weight-variety"
+          ],
+          "byte_length": 7857,
+          "hash": "sha256:25b508749a65e302d4810b25ced711f77d4c7db5921cafcff23a16272bb4318b",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_google_gemma-4-26b-a4b-it/compiled/sample-012.html",
+          "tells": [
+            "ahd/weight-variety",
+            "ahd/tracking-per-size"
+          ],
+          "byte_length": 8195,
+          "hash": "sha256:80e7aa2da032d3a6790c76f786acdb484f5adbe81eeb0f49d47abd35f378da36",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_google_gemma-4-26b-a4b-it/compiled/sample-013.html",
+          "tells": [
+            "ahd/weight-variety"
+          ],
+          "byte_length": 7972,
+          "hash": "sha256:138027c4864fbc6d0fb4293984510ac3da1c6e74b6e50fe0b3fa1923b05fb9da",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_google_gemma-4-26b-a4b-it/compiled/sample-014.html",
+          "tells": [],
+          "byte_length": 7971,
+          "hash": "sha256:d5cee8d6e3141e67384c64840cff66728d6e4783fc799a37a9522a1035a60225",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_google_gemma-4-26b-a4b-it/compiled/sample-016.html",
+          "tells": [
+            "ahd/weight-variety"
+          ],
+          "byte_length": 7591,
+          "hash": "sha256:2a4fd1db729757ca6026ee6ff82d47b6d51244e654ed02a4a55da0c8d9ab075b",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_google_gemma-4-26b-a4b-it/compiled/sample-017.html",
+          "tells": [
+            "ahd/weight-variety",
+            "ahd/tracking-per-size"
+          ],
+          "byte_length": 7702,
+          "hash": "sha256:bff521470bb89871a31dec98356fa9fd25426957a97fa6b1fb2b6e5c4385c591",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_google_gemma-4-26b-a4b-it/compiled/sample-018.html",
+          "tells": [
+            "ahd/weight-variety"
+          ],
+          "byte_length": 8099,
+          "hash": "sha256:b69573c726675ec9a64ab4bc5d7d9673f6777393749d9b29f5de4b8a1ecba669",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_google_gemma-4-26b-a4b-it/compiled/sample-020.html",
+          "tells": [
+            "ahd/weight-variety"
+          ],
+          "byte_length": 7761,
+          "hash": "sha256:2ee42cd328b582ad1c4a11064b4f465e8162365c1705186cdca71e89f8c2a1d9",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_google_gemma-4-26b-a4b-it/compiled/sample-021.html",
+          "tells": [
+            "ahd/weight-variety"
+          ],
+          "byte_length": 7817,
+          "hash": "sha256:64f6e250bf51ef341d8d914a96e881c613d2820fff05a4354fc95f01c88d7a1e",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_google_gemma-4-26b-a4b-it/compiled/sample-022.html",
+          "tells": [
+            "ahd/weight-variety",
+            "ahd/tracking-per-size",
+            "ahd/radius-hierarchy"
+          ],
+          "byte_length": 7817,
+          "hash": "sha256:97d8d72f0392595ae9e2e4d28b6cb56cebfc1aa4eb27e729530acfa6789eec1b",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_google_gemma-4-26b-a4b-it/compiled/sample-023.html",
+          "tells": [
+            "ahd/weight-variety"
+          ],
+          "byte_length": 8122,
+          "hash": "sha256:2aff6083c94b91b54d2b17c099dbe072f2c2fa3a983adc1388e671397b56c139",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_google_gemma-4-26b-a4b-it/compiled/sample-024.html",
+          "tells": [
+            "ahd/weight-variety",
+            "ahd/tracking-per-size"
+          ],
+          "byte_length": 6268,
+          "hash": "sha256:704b0bb932a2468cb440e7409f018b682d8f7f618a772ea22212ef21d8e14489",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_google_gemma-4-26b-a4b-it/compiled/sample-025.html",
+          "tells": [
+            "ahd/weight-variety"
+          ],
+          "byte_length": 6958,
+          "hash": "sha256:6fec5128582cca789ed5dc4e49d1fc6de8be7cee14519874a80bf609af78803b",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_google_gemma-4-26b-a4b-it/compiled/sample-026.html",
+          "tells": [
+            "ahd/weight-variety"
+          ],
+          "byte_length": 7849,
+          "hash": "sha256:03b5454e682f01f47d0aff1f9fb72b73f5135ae7e72fc8ad2fcd3a6cbd2d1bcc",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_google_gemma-4-26b-a4b-it/compiled/sample-028.html",
+          "tells": [],
+          "byte_length": 7362,
+          "hash": "sha256:0c31c823727a246fb7edbf2b839c76070e5994a835fb0f63783818fefb8ced0a",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_google_gemma-4-26b-a4b-it/compiled/sample-029.html",
+          "tells": [
+            "ahd/weight-variety",
+            "ahd/tracking-per-size"
+          ],
+          "byte_length": 7049,
+          "hash": "sha256:14dd5c1e96c4ad3a07a2f3bf07f55734ffc3a5f54ea241d285776d50f57934d3",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_google_gemma-4-26b-a4b-it/compiled/sample-030.html",
+          "tells": [
+            "ahd/weight-variety",
+            "ahd/tracking-per-size"
+          ],
+          "byte_length": 7118,
+          "hash": "sha256:ca6fd1fc55caf8f249c2d2bf9ad891739b0f4e68d8dc4e6bc3153d9bef17e2dd",
+          "scored": true
+        }
+      ]
+    },
+    {
+      "model": "@cf/meta/llama-4-scout-17b-16e-instruct",
+      "condition": "raw",
+      "samples": [
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_meta_llama-4-scout-17b-16e-instruct/raw/sample-001.html",
+          "tells": [
+            "ahd/require-type-pairing",
+            "ahd/require-named-grid"
+          ],
+          "byte_length": 2899,
+          "hash": "sha256:6e23a8fc66a81e03a3eccaa1b12bc938ead6b31d024e20f991633740b0e0de1b",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_meta_llama-4-scout-17b-16e-instruct/raw/sample-002.html",
+          "tells": [
+            "ahd/require-type-pairing",
+            "ahd/require-named-grid"
+          ],
+          "byte_length": 2899,
+          "hash": "sha256:6e23a8fc66a81e03a3eccaa1b12bc938ead6b31d024e20f991633740b0e0de1b",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_meta_llama-4-scout-17b-16e-instruct/raw/sample-003.html",
+          "tells": [
+            "ahd/require-type-pairing",
+            "ahd/require-named-grid"
+          ],
+          "byte_length": 2909,
+          "hash": "sha256:72a7e5e1fccec196b5a0f8162aa577ed86cb2608717399364d20fec0e81b36ba",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_meta_llama-4-scout-17b-16e-instruct/raw/sample-004.html",
+          "tells": [
+            "ahd/require-type-pairing",
+            "ahd/require-named-grid"
+          ],
+          "byte_length": 2899,
+          "hash": "sha256:6e23a8fc66a81e03a3eccaa1b12bc938ead6b31d024e20f991633740b0e0de1b",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_meta_llama-4-scout-17b-16e-instruct/raw/sample-005.html",
+          "tells": [
+            "ahd/require-type-pairing",
+            "ahd/require-named-grid"
+          ],
+          "byte_length": 2899,
+          "hash": "sha256:6e23a8fc66a81e03a3eccaa1b12bc938ead6b31d024e20f991633740b0e0de1b",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_meta_llama-4-scout-17b-16e-instruct/raw/sample-006.html",
+          "tells": [
+            "ahd/require-type-pairing",
+            "ahd/require-named-grid"
+          ],
+          "byte_length": 2899,
+          "hash": "sha256:6e23a8fc66a81e03a3eccaa1b12bc938ead6b31d024e20f991633740b0e0de1b",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_meta_llama-4-scout-17b-16e-instruct/raw/sample-007.html",
+          "tells": [
+            "ahd/require-type-pairing",
+            "ahd/require-named-grid"
+          ],
+          "byte_length": 2899,
+          "hash": "sha256:6e23a8fc66a81e03a3eccaa1b12bc938ead6b31d024e20f991633740b0e0de1b",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_meta_llama-4-scout-17b-16e-instruct/raw/sample-008.html",
+          "tells": [
+            "ahd/require-type-pairing",
+            "ahd/require-named-grid"
+          ],
+          "byte_length": 2899,
+          "hash": "sha256:6e23a8fc66a81e03a3eccaa1b12bc938ead6b31d024e20f991633740b0e0de1b",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_meta_llama-4-scout-17b-16e-instruct/raw/sample-009.html",
+          "tells": [
+            "ahd/require-type-pairing",
+            "ahd/require-named-grid"
+          ],
+          "byte_length": 2899,
+          "hash": "sha256:6e23a8fc66a81e03a3eccaa1b12bc938ead6b31d024e20f991633740b0e0de1b",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_meta_llama-4-scout-17b-16e-instruct/raw/sample-010.html",
+          "tells": [
+            "ahd/require-type-pairing",
+            "ahd/require-named-grid"
+          ],
+          "byte_length": 2899,
+          "hash": "sha256:6e23a8fc66a81e03a3eccaa1b12bc938ead6b31d024e20f991633740b0e0de1b",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_meta_llama-4-scout-17b-16e-instruct/raw/sample-011.html",
+          "tells": [
+            "ahd/require-type-pairing",
+            "ahd/require-named-grid"
+          ],
+          "byte_length": 2899,
+          "hash": "sha256:6e23a8fc66a81e03a3eccaa1b12bc938ead6b31d024e20f991633740b0e0de1b",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_meta_llama-4-scout-17b-16e-instruct/raw/sample-012.html",
+          "tells": [
+            "ahd/require-type-pairing",
+            "ahd/require-named-grid"
+          ],
+          "byte_length": 2899,
+          "hash": "sha256:6e23a8fc66a81e03a3eccaa1b12bc938ead6b31d024e20f991633740b0e0de1b",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_meta_llama-4-scout-17b-16e-instruct/raw/sample-013.html",
+          "tells": [
+            "ahd/require-type-pairing",
+            "ahd/require-named-grid"
+          ],
+          "byte_length": 3046,
+          "hash": "sha256:cedea23ea7f8f51431148c73b21727f045f3054d6bb56e679aac3dd9e52c9dfb",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_meta_llama-4-scout-17b-16e-instruct/raw/sample-014.html",
+          "tells": [
+            "ahd/require-type-pairing",
+            "ahd/require-named-grid"
+          ],
+          "byte_length": 2899,
+          "hash": "sha256:6e23a8fc66a81e03a3eccaa1b12bc938ead6b31d024e20f991633740b0e0de1b",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_meta_llama-4-scout-17b-16e-instruct/raw/sample-015.html",
+          "tells": [
+            "ahd/require-type-pairing",
+            "ahd/require-named-grid"
+          ],
+          "byte_length": 2899,
+          "hash": "sha256:6e23a8fc66a81e03a3eccaa1b12bc938ead6b31d024e20f991633740b0e0de1b",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_meta_llama-4-scout-17b-16e-instruct/raw/sample-016.html",
+          "tells": [
+            "ahd/require-type-pairing",
+            "ahd/require-named-grid"
+          ],
+          "byte_length": 3046,
+          "hash": "sha256:cedea23ea7f8f51431148c73b21727f045f3054d6bb56e679aac3dd9e52c9dfb",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_meta_llama-4-scout-17b-16e-instruct/raw/sample-017.html",
+          "tells": [
+            "ahd/require-type-pairing",
+            "ahd/require-named-grid"
+          ],
+          "byte_length": 2899,
+          "hash": "sha256:6e23a8fc66a81e03a3eccaa1b12bc938ead6b31d024e20f991633740b0e0de1b",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_meta_llama-4-scout-17b-16e-instruct/raw/sample-018.html",
+          "tells": [
+            "ahd/require-type-pairing",
+            "ahd/require-named-grid"
+          ],
+          "byte_length": 2899,
+          "hash": "sha256:6e23a8fc66a81e03a3eccaa1b12bc938ead6b31d024e20f991633740b0e0de1b",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_meta_llama-4-scout-17b-16e-instruct/raw/sample-019.html",
+          "tells": [
+            "ahd/require-type-pairing",
+            "ahd/require-named-grid"
+          ],
+          "byte_length": 3046,
+          "hash": "sha256:cedea23ea7f8f51431148c73b21727f045f3054d6bb56e679aac3dd9e52c9dfb",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_meta_llama-4-scout-17b-16e-instruct/raw/sample-020.html",
+          "tells": [
+            "ahd/require-type-pairing",
+            "ahd/require-named-grid"
+          ],
+          "byte_length": 2899,
+          "hash": "sha256:6e23a8fc66a81e03a3eccaa1b12bc938ead6b31d024e20f991633740b0e0de1b",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_meta_llama-4-scout-17b-16e-instruct/raw/sample-021.html",
+          "tells": [
+            "ahd/require-type-pairing",
+            "ahd/require-named-grid"
+          ],
+          "byte_length": 2899,
+          "hash": "sha256:6e23a8fc66a81e03a3eccaa1b12bc938ead6b31d024e20f991633740b0e0de1b",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_meta_llama-4-scout-17b-16e-instruct/raw/sample-022.html",
+          "tells": [
+            "ahd/require-type-pairing",
+            "ahd/require-named-grid"
+          ],
+          "byte_length": 2899,
+          "hash": "sha256:6e23a8fc66a81e03a3eccaa1b12bc938ead6b31d024e20f991633740b0e0de1b",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_meta_llama-4-scout-17b-16e-instruct/raw/sample-023.html",
+          "tells": [
+            "ahd/require-type-pairing",
+            "ahd/require-named-grid"
+          ],
+          "byte_length": 3046,
+          "hash": "sha256:cedea23ea7f8f51431148c73b21727f045f3054d6bb56e679aac3dd9e52c9dfb",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_meta_llama-4-scout-17b-16e-instruct/raw/sample-024.html",
+          "tells": [
+            "ahd/require-type-pairing",
+            "ahd/require-named-grid"
+          ],
+          "byte_length": 2909,
+          "hash": "sha256:72a7e5e1fccec196b5a0f8162aa577ed86cb2608717399364d20fec0e81b36ba",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_meta_llama-4-scout-17b-16e-instruct/raw/sample-025.html",
+          "tells": [
+            "ahd/require-type-pairing",
+            "ahd/require-named-grid"
+          ],
+          "byte_length": 2899,
+          "hash": "sha256:6e23a8fc66a81e03a3eccaa1b12bc938ead6b31d024e20f991633740b0e0de1b",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_meta_llama-4-scout-17b-16e-instruct/raw/sample-026.html",
+          "tells": [
+            "ahd/require-type-pairing",
+            "ahd/require-named-grid"
+          ],
+          "byte_length": 2909,
+          "hash": "sha256:72a7e5e1fccec196b5a0f8162aa577ed86cb2608717399364d20fec0e81b36ba",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_meta_llama-4-scout-17b-16e-instruct/raw/sample-027.html",
+          "tells": [
+            "ahd/require-type-pairing",
+            "ahd/require-named-grid"
+          ],
+          "byte_length": 2899,
+          "hash": "sha256:6e23a8fc66a81e03a3eccaa1b12bc938ead6b31d024e20f991633740b0e0de1b",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_meta_llama-4-scout-17b-16e-instruct/raw/sample-028.html",
+          "tells": [
+            "ahd/require-type-pairing",
+            "ahd/require-named-grid"
+          ],
+          "byte_length": 2899,
+          "hash": "sha256:6e23a8fc66a81e03a3eccaa1b12bc938ead6b31d024e20f991633740b0e0de1b",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_meta_llama-4-scout-17b-16e-instruct/raw/sample-029.html",
+          "tells": [
+            "ahd/require-type-pairing",
+            "ahd/require-named-grid"
+          ],
+          "byte_length": 3046,
+          "hash": "sha256:cedea23ea7f8f51431148c73b21727f045f3054d6bb56e679aac3dd9e52c9dfb",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_meta_llama-4-scout-17b-16e-instruct/raw/sample-030.html",
+          "tells": [
+            "ahd/require-type-pairing",
+            "ahd/require-named-grid"
+          ],
+          "byte_length": 2909,
+          "hash": "sha256:72a7e5e1fccec196b5a0f8162aa577ed86cb2608717399364d20fec0e81b36ba",
+          "scored": true
+        }
+      ]
+    },
+    {
+      "model": "@cf/meta/llama-4-scout-17b-16e-instruct",
+      "condition": "compiled",
+      "samples": [
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_meta_llama-4-scout-17b-16e-instruct/compiled/sample-001.html",
+          "tells": [
+            "ahd/line-height-per-size",
+            "ahd/radius-hierarchy"
+          ],
+          "byte_length": 2947,
+          "hash": "sha256:c1cfc480504c0380ddab9c4012a6cd72280a3659fcbee4769e4588714c812b79",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_meta_llama-4-scout-17b-16e-instruct/compiled/sample-002.html",
+          "tells": [
+            "ahd/line-height-per-size",
+            "ahd/radius-hierarchy"
+          ],
+          "byte_length": 2947,
+          "hash": "sha256:c1cfc480504c0380ddab9c4012a6cd72280a3659fcbee4769e4588714c812b79",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_meta_llama-4-scout-17b-16e-instruct/compiled/sample-003.html",
+          "tells": [
+            "ahd/line-height-per-size",
+            "ahd/radius-hierarchy"
+          ],
+          "byte_length": 4067,
+          "hash": "sha256:ad834f589194eb9157a170e9376ca6b5369b3f9e09d05bb277de9724c64e225b",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_meta_llama-4-scout-17b-16e-instruct/compiled/sample-004.html",
+          "tells": [
+            "ahd/line-height-per-size",
+            "ahd/radius-hierarchy"
+          ],
+          "byte_length": 4043,
+          "hash": "sha256:36d6bed1e2a8068e61ab4eb4362dd1d69282c5398e5fdc239a7bab09c1e510c1",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_meta_llama-4-scout-17b-16e-instruct/compiled/sample-005.html",
+          "tells": [
+            "ahd/line-height-per-size",
+            "ahd/radius-hierarchy"
+          ],
+          "byte_length": 4043,
+          "hash": "sha256:36d6bed1e2a8068e61ab4eb4362dd1d69282c5398e5fdc239a7bab09c1e510c1",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_meta_llama-4-scout-17b-16e-instruct/compiled/sample-006.html",
+          "tells": [
+            "ahd/line-height-per-size",
+            "ahd/radius-hierarchy"
+          ],
+          "byte_length": 4043,
+          "hash": "sha256:36d6bed1e2a8068e61ab4eb4362dd1d69282c5398e5fdc239a7bab09c1e510c1",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_meta_llama-4-scout-17b-16e-instruct/compiled/sample-007.html",
+          "tells": [
+            "ahd/line-height-per-size",
+            "ahd/radius-hierarchy"
+          ],
+          "byte_length": 4664,
+          "hash": "sha256:5cb6899e204ab8661d4cfa66ebf02351f22fef94352592738727ba37b62891cf",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_meta_llama-4-scout-17b-16e-instruct/compiled/sample-008.html",
+          "tells": [
+            "ahd/line-height-per-size",
+            "ahd/radius-hierarchy"
+          ],
+          "byte_length": 4664,
+          "hash": "sha256:5cb6899e204ab8661d4cfa66ebf02351f22fef94352592738727ba37b62891cf",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_meta_llama-4-scout-17b-16e-instruct/compiled/sample-009.html",
+          "tells": [
+            "ahd/line-height-per-size",
+            "ahd/radius-hierarchy"
+          ],
+          "byte_length": 4043,
+          "hash": "sha256:36d6bed1e2a8068e61ab4eb4362dd1d69282c5398e5fdc239a7bab09c1e510c1",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_meta_llama-4-scout-17b-16e-instruct/compiled/sample-010.html",
+          "tells": [
+            "ahd/line-height-per-size",
+            "ahd/radius-hierarchy"
+          ],
+          "byte_length": 4043,
+          "hash": "sha256:36d6bed1e2a8068e61ab4eb4362dd1d69282c5398e5fdc239a7bab09c1e510c1",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_meta_llama-4-scout-17b-16e-instruct/compiled/sample-011.html",
+          "tells": [
+            "ahd/radius-hierarchy"
+          ],
+          "byte_length": 4536,
+          "hash": "sha256:5864f095c132106e50711aa3acca82e75b24a809dd628d6291c096f5024f4371",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_meta_llama-4-scout-17b-16e-instruct/compiled/sample-012.html",
+          "tells": [
+            "ahd/require-type-pairing",
+            "ahd/radius-hierarchy"
+          ],
+          "byte_length": 4110,
+          "hash": "sha256:8e0ec4382c4cb9358483550bd706961e6b1ef4249c458379db4c427a1d996b8b",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_meta_llama-4-scout-17b-16e-instruct/compiled/sample-013.html",
+          "tells": [
+            "ahd/line-height-per-size",
+            "ahd/radius-hierarchy"
+          ],
+          "byte_length": 3076,
+          "hash": "sha256:f24eb91be11b2c8c0e6a2dbb10f305345e604086284ef5afd09b226ef6e1a955",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_meta_llama-4-scout-17b-16e-instruct/compiled/sample-014.html",
+          "tells": [
+            "ahd/line-height-per-size",
+            "ahd/radius-hierarchy"
+          ],
+          "byte_length": 2833,
+          "hash": "sha256:0813b248e02bdc66d4138c890d6b9beca658d84e3e7990e0aa34e0ca4f95a962",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_meta_llama-4-scout-17b-16e-instruct/compiled/sample-015.html",
+          "tells": [
+            "ahd/line-height-per-size",
+            "ahd/radius-hierarchy"
+          ],
+          "byte_length": 4295,
+          "hash": "sha256:28e11297dc2d189b6733d703deddd97387c28aa79595414947fd052a2bab89da",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_meta_llama-4-scout-17b-16e-instruct/compiled/sample-016.html",
+          "tells": [
+            "ahd/line-height-per-size",
+            "ahd/radius-hierarchy"
+          ],
+          "byte_length": 2947,
+          "hash": "sha256:c1cfc480504c0380ddab9c4012a6cd72280a3659fcbee4769e4588714c812b79",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_meta_llama-4-scout-17b-16e-instruct/compiled/sample-017.html",
+          "tells": [
+            "ahd/line-height-per-size",
+            "ahd/radius-hierarchy"
+          ],
+          "byte_length": 4551,
+          "hash": "sha256:31de663e959d54041d5f922b1fb419683d1cd39b5d727b89f5afe1dd919679da",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_meta_llama-4-scout-17b-16e-instruct/compiled/sample-018.html",
+          "tells": [
+            "ahd/line-height-per-size",
+            "ahd/radius-hierarchy"
+          ],
+          "byte_length": 4561,
+          "hash": "sha256:09de878734e71aceafed7f6934c3e957fc8ff198d9a5ee2d63922afb177c3cd7",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_meta_llama-4-scout-17b-16e-instruct/compiled/sample-019.html",
+          "tells": [
+            "ahd/line-height-per-size",
+            "ahd/radius-hierarchy"
+          ],
+          "byte_length": 2953,
+          "hash": "sha256:7a9b6f0caa7973a8302cff8a72d0e90689522ccc963fa4631be47da99fd93b35",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_meta_llama-4-scout-17b-16e-instruct/compiled/sample-020.html",
+          "tells": [
+            "ahd/line-height-per-size",
+            "ahd/radius-hierarchy"
+          ],
+          "byte_length": 2953,
+          "hash": "sha256:7a9b6f0caa7973a8302cff8a72d0e90689522ccc963fa4631be47da99fd93b35",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_meta_llama-4-scout-17b-16e-instruct/compiled/sample-021.html",
+          "tells": [
+            "ahd/line-height-per-size",
+            "ahd/radius-hierarchy"
+          ],
+          "byte_length": 3045,
+          "hash": "sha256:a951e48c3724e36463e817366c840dd51c0cf5144d037d3392949ed1511af3aa",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_meta_llama-4-scout-17b-16e-instruct/compiled/sample-022.html",
+          "tells": [
+            "ahd/line-height-per-size",
+            "ahd/radius-hierarchy"
+          ],
+          "byte_length": 4694,
+          "hash": "sha256:360825bd78412d265aa998c1a6db05a74831bea9f172ca01c4898631385b0f4b",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_meta_llama-4-scout-17b-16e-instruct/compiled/sample-023.html",
+          "tells": [
+            "ahd/line-height-per-size",
+            "ahd/radius-hierarchy"
+          ],
+          "byte_length": 4669,
+          "hash": "sha256:b24e214219182327d83a85f42c2fb70b23ea0a42229daf55f7d3340076225d8c",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_meta_llama-4-scout-17b-16e-instruct/compiled/sample-024.html",
+          "tells": [
+            "ahd/line-height-per-size",
+            "ahd/radius-hierarchy"
+          ],
+          "byte_length": 4043,
+          "hash": "sha256:36d6bed1e2a8068e61ab4eb4362dd1d69282c5398e5fdc239a7bab09c1e510c1",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_meta_llama-4-scout-17b-16e-instruct/compiled/sample-025.html",
+          "tells": [
+            "ahd/line-height-per-size",
+            "ahd/radius-hierarchy"
+          ],
+          "byte_length": 3076,
+          "hash": "sha256:f24eb91be11b2c8c0e6a2dbb10f305345e604086284ef5afd09b226ef6e1a955",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_meta_llama-4-scout-17b-16e-instruct/compiled/sample-026.html",
+          "tells": [
+            "ahd/line-height-per-size",
+            "ahd/radius-hierarchy"
+          ],
+          "byte_length": 2953,
+          "hash": "sha256:7a9b6f0caa7973a8302cff8a72d0e90689522ccc963fa4631be47da99fd93b35",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_meta_llama-4-scout-17b-16e-instruct/compiled/sample-027.html",
+          "tells": [
+            "ahd/line-height-per-size",
+            "ahd/radius-hierarchy"
+          ],
+          "byte_length": 2947,
+          "hash": "sha256:c1cfc480504c0380ddab9c4012a6cd72280a3659fcbee4769e4588714c812b79",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_meta_llama-4-scout-17b-16e-instruct/compiled/sample-028.html",
+          "tells": [
+            "ahd/line-height-per-size",
+            "ahd/radius-hierarchy"
+          ],
+          "byte_length": 3070,
+          "hash": "sha256:fbaec7815de9e4ef729cefa584bee10cf08f1b9edc22825692b004c35e0df24f",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_meta_llama-4-scout-17b-16e-instruct/compiled/sample-029.html",
+          "tells": [
+            "ahd/line-height-per-size",
+            "ahd/radius-hierarchy"
+          ],
+          "byte_length": 2947,
+          "hash": "sha256:c1cfc480504c0380ddab9c4012a6cd72280a3659fcbee4769e4588714c812b79",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_meta_llama-4-scout-17b-16e-instruct/compiled/sample-030.html",
+          "tells": [
+            "ahd/line-height-per-size",
+            "ahd/radius-hierarchy"
+          ],
+          "byte_length": 4043,
+          "hash": "sha256:36d6bed1e2a8068e61ab4eb4362dd1d69282c5398e5fdc239a7bab09c1e510c1",
+          "scored": true
+        }
+      ]
+    },
+    {
+      "model": "@cf/mistralai/mistral-small-3.1-24b-instruct",
+      "condition": "raw",
+      "samples": [
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_mistralai_mistral-small-3.1-24b-instruct/raw/sample-001.html",
+          "tells": [
+            "ahd/require-type-pairing",
+            "ahd/require-named-grid",
+            "ahd/radius-hierarchy"
+          ],
+          "byte_length": 2780,
+          "hash": "sha256:5b3f8c49cc269f013c3764df5f2b51a64cf5e731aec42c8a98cc15f6d2b1ab0e",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_mistralai_mistral-small-3.1-24b-instruct/raw/sample-002.html",
+          "tells": [
+            "ahd/require-type-pairing",
+            "ahd/require-named-grid",
+            "ahd/radius-hierarchy"
+          ],
+          "byte_length": 2877,
+          "hash": "sha256:2ba343fe3bc21ba36c93fd8b83b30f07c74624a17109f678571dc673cebe5c01",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_mistralai_mistral-small-3.1-24b-instruct/raw/sample-003.html",
+          "tells": [
+            "ahd/line-height-per-size",
+            "ahd/require-named-grid",
+            "ahd/radius-hierarchy"
+          ],
+          "byte_length": 3259,
+          "hash": "sha256:a0ce7cad63d7bf3d52f7d1e548e932ee64a8cdf0c7f0805ba5c46f3d4ab2ba92",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_mistralai_mistral-small-3.1-24b-instruct/raw/sample-004.html",
+          "tells": [
+            "ahd/require-type-pairing",
+            "ahd/require-named-grid",
+            "ahd/radius-hierarchy"
+          ],
+          "byte_length": 2800,
+          "hash": "sha256:1e8081d087f7814302dcdcbaccf74906d810aae1ca2bd60f592801bbc2720e73",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_mistralai_mistral-small-3.1-24b-instruct/raw/sample-005.html",
+          "tells": [
+            "ahd/require-type-pairing",
+            "ahd/line-height-per-size",
+            "ahd/require-named-grid",
+            "ahd/radius-hierarchy"
+          ],
+          "byte_length": 3253,
+          "hash": "sha256:923d1498efe905c94b08235b56f1028ddc81647e6efbb8e083368825ed0c76ee",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_mistralai_mistral-small-3.1-24b-instruct/raw/sample-006.html",
+          "tells": [
+            "ahd/require-type-pairing",
+            "ahd/require-named-grid",
+            "ahd/radius-hierarchy"
+          ],
+          "byte_length": 2648,
+          "hash": "sha256:3b756460a811e1c1d56e2621269bdf88847d0e20f5dc9984ae57d0ba3a32d088",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_mistralai_mistral-small-3.1-24b-instruct/raw/sample-007.html",
+          "tells": [
+            "ahd/require-type-pairing",
+            "ahd/line-height-per-size",
+            "ahd/require-named-grid",
+            "ahd/radius-hierarchy"
+          ],
+          "byte_length": 3083,
+          "hash": "sha256:d98d0d7d3107761e08ca15cce3d694ab103f6baa0bc7617e09fd8361e63527a3",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_mistralai_mistral-small-3.1-24b-instruct/raw/sample-008.html",
+          "tells": [
+            "ahd/require-type-pairing",
+            "ahd/line-height-per-size",
+            "ahd/require-named-grid",
+            "ahd/radius-hierarchy"
+          ],
+          "byte_length": 3137,
+          "hash": "sha256:2b97bc2dbaebdb5d9c1d83d7874596188afef3891cb1f0fb43cbd39f5ca81ee4",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_mistralai_mistral-small-3.1-24b-instruct/raw/sample-009.html",
+          "tells": [
+            "ahd/require-type-pairing",
+            "ahd/require-named-grid",
+            "ahd/radius-hierarchy"
+          ],
+          "byte_length": 2853,
+          "hash": "sha256:31ddb019582cb8e80d369154fe031b92291d8859382915a31162b7fc6a87ba9e",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_mistralai_mistral-small-3.1-24b-instruct/raw/sample-010.html",
+          "tells": [
+            "ahd/require-type-pairing",
+            "ahd/require-named-grid",
+            "ahd/radius-hierarchy"
+          ],
+          "byte_length": 2815,
+          "hash": "sha256:0999c0497730fe938379b88424459c723da9496d71ffb3c310789b5d526d7f37",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_mistralai_mistral-small-3.1-24b-instruct/raw/sample-011.html",
+          "tells": [
+            "ahd/require-type-pairing",
+            "ahd/require-named-grid",
+            "ahd/radius-hierarchy"
+          ],
+          "byte_length": 2889,
+          "hash": "sha256:5902741e64889d197d218e18b1ea95ad4a376f218b65bb6ea3d1407b87ae58b5",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_mistralai_mistral-small-3.1-24b-instruct/raw/sample-012.html",
+          "tells": [
+            "ahd/require-type-pairing",
+            "ahd/require-named-grid",
+            "ahd/radius-hierarchy"
+          ],
+          "byte_length": 2810,
+          "hash": "sha256:1788231fdb11a234f01e6ebdcc102ce642f67f89b603a781db4c61b9b47674f6",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_mistralai_mistral-small-3.1-24b-instruct/raw/sample-013.html",
+          "tells": [
+            "ahd/require-type-pairing",
+            "ahd/require-named-grid",
+            "ahd/radius-hierarchy"
+          ],
+          "byte_length": 2910,
+          "hash": "sha256:ac57eb9ba43a6d6b6bc8330ea7630bdc623ab31489bf6d401ddb57891592509e",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_mistralai_mistral-small-3.1-24b-instruct/raw/sample-014.html",
+          "tells": [
+            "ahd/require-type-pairing",
+            "ahd/line-height-per-size",
+            "ahd/require-named-grid",
+            "ahd/radius-hierarchy"
+          ],
+          "byte_length": 3166,
+          "hash": "sha256:2ed700c5aa8881eaea3f1cce2cac8a356ab0fab6b192ab0fba04bb16f047fa85",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_mistralai_mistral-small-3.1-24b-instruct/raw/sample-015.html",
+          "tells": [
+            "ahd/require-type-pairing",
+            "ahd/line-height-per-size",
+            "ahd/require-named-grid",
+            "ahd/radius-hierarchy"
+          ],
+          "byte_length": 3009,
+          "hash": "sha256:d6202ead578548a8bccbe59f180823e60dd67ae8962f07559a9a5957f723f4dc",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_mistralai_mistral-small-3.1-24b-instruct/raw/sample-016.html",
+          "tells": [
+            "ahd/require-type-pairing",
+            "ahd/line-height-per-size",
+            "ahd/require-named-grid",
+            "ahd/radius-hierarchy"
+          ],
+          "byte_length": 3141,
+          "hash": "sha256:acac49ccd1b0509fc7b73be1500e23bbfe0c31b4376a238613032c90f11dcddb",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_mistralai_mistral-small-3.1-24b-instruct/raw/sample-017.html",
+          "tells": [
+            "ahd/require-type-pairing",
+            "ahd/line-height-per-size",
+            "ahd/require-named-grid",
+            "ahd/radius-hierarchy"
+          ],
+          "byte_length": 2959,
+          "hash": "sha256:32603e731b6b8304b8f89e06235c00703b3508c797eefabb603f9e34fdd0ec55",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_mistralai_mistral-small-3.1-24b-instruct/raw/sample-018.html",
+          "tells": [
+            "ahd/require-type-pairing",
+            "ahd/require-named-grid",
+            "ahd/radius-hierarchy"
+          ],
+          "byte_length": 2849,
+          "hash": "sha256:af33b5394c34d48f06bc1eaf57b3fcbe512d0d039b070b11fbdcee109f8fd1fb",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_mistralai_mistral-small-3.1-24b-instruct/raw/sample-019.html",
+          "tells": [
+            "ahd/require-type-pairing",
+            "ahd/require-named-grid",
+            "ahd/radius-hierarchy"
+          ],
+          "byte_length": 2776,
+          "hash": "sha256:fa72b68a49cc1827d3a78726c221d62e25be3a8f4e3b6f8df79c18bcd989dc9b",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_mistralai_mistral-small-3.1-24b-instruct/raw/sample-020.html",
+          "tells": [
+            "ahd/require-type-pairing",
+            "ahd/line-height-per-size",
+            "ahd/require-named-grid",
+            "ahd/radius-hierarchy"
+          ],
+          "byte_length": 3116,
+          "hash": "sha256:dc0c27000c20c3c1293c6a40869de700959fd5a6ddef097febec408d75ee4521",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_mistralai_mistral-small-3.1-24b-instruct/raw/sample-021.html",
+          "tells": [
+            "ahd/require-type-pairing",
+            "ahd/line-height-per-size",
+            "ahd/require-named-grid",
+            "ahd/radius-hierarchy"
+          ],
+          "byte_length": 3170,
+          "hash": "sha256:56ebe86c118432eface448b5ad6319544ed03f67e92bcf82f7f3a4be81bbed9b",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_mistralai_mistral-small-3.1-24b-instruct/raw/sample-022.html",
+          "tells": [
+            "ahd/require-type-pairing",
+            "ahd/require-named-grid",
+            "ahd/radius-hierarchy"
+          ],
+          "byte_length": 2800,
+          "hash": "sha256:a4e624ffb125bbd2965d3bf45c09cc7d7908d38497ae1ee464cc14eea7d8e848",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_mistralai_mistral-small-3.1-24b-instruct/raw/sample-023.html",
+          "tells": [
+            "ahd/require-type-pairing",
+            "ahd/require-named-grid",
+            "ahd/radius-hierarchy"
+          ],
+          "byte_length": 2798,
+          "hash": "sha256:0baac9d05841706c9eef9397e66180bcbb67f546ff7779c0f51069de8d53515b",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_mistralai_mistral-small-3.1-24b-instruct/raw/sample-024.html",
+          "tells": [
+            "ahd/require-type-pairing",
+            "ahd/line-height-per-size",
+            "ahd/require-named-grid",
+            "ahd/radius-hierarchy"
+          ],
+          "byte_length": 3178,
+          "hash": "sha256:9c9e0eda25aac4d783c7a2c0307957ab774f6f3948c2b1202d94854f86b3fe83",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_mistralai_mistral-small-3.1-24b-instruct/raw/sample-025.html",
+          "tells": [
+            "ahd/require-type-pairing",
+            "ahd/line-height-per-size",
+            "ahd/require-named-grid",
+            "ahd/radius-hierarchy"
+          ],
+          "byte_length": 3213,
+          "hash": "sha256:93d1d25473a17f1d8d61252276e993e3c6c33437e541a7d1bb89bf1e0cf68fdd",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_mistralai_mistral-small-3.1-24b-instruct/raw/sample-026.html",
+          "tells": [
+            "ahd/require-type-pairing",
+            "ahd/line-height-per-size",
+            "ahd/require-named-grid",
+            "ahd/radius-hierarchy"
+          ],
+          "byte_length": 2971,
+          "hash": "sha256:a64425d2b2ed451a5fbe1656a58024ceca622e08dcf3166534a606a8bebea7d1",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_mistralai_mistral-small-3.1-24b-instruct/raw/sample-027.html",
+          "tells": [
+            "ahd/require-type-pairing",
+            "ahd/line-height-per-size",
+            "ahd/require-named-grid",
+            "ahd/radius-hierarchy"
+          ],
+          "byte_length": 3057,
+          "hash": "sha256:005a242867de0d50800e9913423678d95a67f23157e5c47a32d6fce24a30a0f8",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_mistralai_mistral-small-3.1-24b-instruct/raw/sample-028.html",
+          "tells": [
+            "ahd/require-type-pairing",
+            "ahd/line-height-per-size",
+            "ahd/require-named-grid",
+            "ahd/radius-hierarchy"
+          ],
+          "byte_length": 3068,
+          "hash": "sha256:4aee689fbded6df5b82ff84ffe5fd7f638913a85c74f74091e9dac39ca35813b",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_mistralai_mistral-small-3.1-24b-instruct/raw/sample-029.html",
+          "tells": [
+            "ahd/require-type-pairing",
+            "ahd/require-named-grid",
+            "ahd/radius-hierarchy"
+          ],
+          "byte_length": 2884,
+          "hash": "sha256:458819886f5031f7ef23161dc4694e444212d6bd482a1544701872038a3a91ea",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_mistralai_mistral-small-3.1-24b-instruct/raw/sample-030.html",
+          "tells": [
+            "ahd/require-type-pairing",
+            "ahd/require-named-grid",
+            "ahd/radius-hierarchy"
+          ],
+          "byte_length": 2793,
+          "hash": "sha256:8d31b5ca06bc10dbf3a4df316e52ec0bcb23bf03cf4699a48834267d8c76dbde",
+          "scored": true
+        }
+      ]
+    },
+    {
+      "model": "@cf/mistralai/mistral-small-3.1-24b-instruct",
+      "condition": "compiled",
+      "samples": [
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_mistralai_mistral-small-3.1-24b-instruct/compiled/sample-001.html",
+          "tells": [],
+          "byte_length": 5308,
+          "hash": "sha256:253501c450dce62c05be276bc6c63adfc780ee9937985cb0c05a9b83c3c99e63",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_mistralai_mistral-small-3.1-24b-instruct/compiled/sample-002.html",
+          "tells": [],
+          "byte_length": 3602,
+          "hash": "sha256:1c56b34a73fdb98ee0bd649800dd6a444e9fadb3a6c2b96cc1a64aef6a6c3fb1",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_mistralai_mistral-small-3.1-24b-instruct/compiled/sample-003.html",
+          "tells": [],
+          "byte_length": 5065,
+          "hash": "sha256:aba05e0fa3fe61eb2d63f38b087885930df081f63a2d9cb5ac2c68c2dff62546",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_mistralai_mistral-small-3.1-24b-instruct/compiled/sample-004.html",
+          "tells": [
+            "ahd/require-named-grid"
+          ],
+          "byte_length": 5117,
+          "hash": "sha256:f2d4539eb3d1c5176edcd5f81af6c5aa9705d3b16e8b50a3b7dc52c23970c461",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_mistralai_mistral-small-3.1-24b-instruct/compiled/sample-005.html",
+          "tells": [
+            "ahd/line-height-per-size",
+            "ahd/require-named-grid"
+          ],
+          "byte_length": 4638,
+          "hash": "sha256:b84fb43152b353ddc9c06ac72fd22fe0ceb91ed6ec65207f0b58be5f86a7bc56",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_mistralai_mistral-small-3.1-24b-instruct/compiled/sample-006.html",
+          "tells": [
+            "ahd/line-height-per-size",
+            "ahd/require-named-grid"
+          ],
+          "byte_length": 4191,
+          "hash": "sha256:db00403eccb6386630b73d7441da7dda38083ba8e3f8295b1d253afa25a99667",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_mistralai_mistral-small-3.1-24b-instruct/compiled/sample-007.html",
+          "tells": [
+            "ahd/line-height-per-size",
+            "ahd/require-named-grid"
+          ],
+          "byte_length": 4534,
+          "hash": "sha256:416f349dc6f30b0099c9264d47a23511ac73b3cefd7a11f454774f9aa9d1a396",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_mistralai_mistral-small-3.1-24b-instruct/compiled/sample-008.html",
+          "tells": [
+            "ahd/require-named-grid"
+          ],
+          "byte_length": 5064,
+          "hash": "sha256:477858fc79f4e9fdfae1f7ab5666d091621794480f797829ca2fdc3af0643d37",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_mistralai_mistral-small-3.1-24b-instruct/compiled/sample-009.html",
+          "tells": [
+            "ahd/line-height-per-size",
+            "ahd/require-named-grid"
+          ],
+          "byte_length": 5011,
+          "hash": "sha256:fda047d683c1a18af63a880300b9bcec9ed44bfc1fa49210e8a840c5cc1b324c",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_mistralai_mistral-small-3.1-24b-instruct/compiled/sample-010.html",
+          "tells": [
+            "ahd/require-named-grid"
+          ],
+          "byte_length": 5232,
+          "hash": "sha256:9a6068d94e363cb68f03d68b348e211ad7dbd287228b540598a95fb96aa10fb9",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_mistralai_mistral-small-3.1-24b-instruct/compiled/sample-011.html",
+          "tells": [],
+          "byte_length": 5800,
+          "hash": "sha256:10f8885ed3c609d78ebdca6162066a2dee9c5d23483480f3ee4fd4084a234546",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_mistralai_mistral-small-3.1-24b-instruct/compiled/sample-012.html",
+          "tells": [],
+          "byte_length": 4758,
+          "hash": "sha256:e9bc2029888a9e15c57b8e2aabdb3415b6b091068f7a9d28882675b05b3b7875",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_mistralai_mistral-small-3.1-24b-instruct/compiled/sample-013.html",
+          "tells": [
+            "ahd/require-named-grid"
+          ],
+          "byte_length": 5139,
+          "hash": "sha256:3b254c4a58b091f71c922c0bf7e527026d412e39727c994659089bb13fac60e6",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_mistralai_mistral-small-3.1-24b-instruct/compiled/sample-014.html",
+          "tells": [
+            "ahd/require-named-grid"
+          ],
+          "byte_length": 5043,
+          "hash": "sha256:9365d4631766c52353ff786b0581bdfd583cd5b846c0740b5cb443f8d1f01eb8",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_mistralai_mistral-small-3.1-24b-instruct/compiled/sample-015.html",
+          "tells": [
+            "ahd/line-height-per-size",
+            "ahd/require-named-grid"
+          ],
+          "byte_length": 4656,
+          "hash": "sha256:f08bcccaf6b878e4613db7a416c9e58a13c60ad85e004c384b094a9756fb0586",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_mistralai_mistral-small-3.1-24b-instruct/compiled/sample-016.html",
+          "tells": [
+            "ahd/require-named-grid"
+          ],
+          "byte_length": 4584,
+          "hash": "sha256:cf296cced74557d6cb484fb393d233f4f04d603c1cc0492cdcdbaf7af0ef9df9",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_mistralai_mistral-small-3.1-24b-instruct/compiled/sample-017.html",
+          "tells": [],
+          "byte_length": 4538,
+          "hash": "sha256:2f3f5b45394bda9352b300fe3042d3ab3110d2ec447da41bf5959d924a5485f0",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_mistralai_mistral-small-3.1-24b-instruct/compiled/sample-018.html",
+          "tells": [
+            "ahd/require-named-grid"
+          ],
+          "byte_length": 4949,
+          "hash": "sha256:5b996b43134b3600521c435ac4b5c83cc61153ea3c6462d68b092e5842762aa9",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_mistralai_mistral-small-3.1-24b-instruct/compiled/sample-019.html",
+          "tells": [
+            "ahd/require-named-grid"
+          ],
+          "byte_length": 4483,
+          "hash": "sha256:8874d89172f2ae173f3de7a0beacfe6b8feac4116c55396b4e7f627537da72b2",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_mistralai_mistral-small-3.1-24b-instruct/compiled/sample-020.html",
+          "tells": [],
+          "byte_length": 5321,
+          "hash": "sha256:e5b0a17e7f9b5e90df0d749d9efa36962451a8dd3fa7ac038b5f8908c27f94f5",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_mistralai_mistral-small-3.1-24b-instruct/compiled/sample-021.html",
+          "tells": [],
+          "byte_length": 4562,
+          "hash": "sha256:2068380b0427ddf230a1e519555d8e9dd04f0dcadea18a42d99a637770e2f7f1",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_mistralai_mistral-small-3.1-24b-instruct/compiled/sample-022.html",
+          "tells": [],
+          "byte_length": 5132,
+          "hash": "sha256:069448178b0a1d1d80429954350e0241ec8bb134c3ebf47124b87006e992db6c",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_mistralai_mistral-small-3.1-24b-instruct/compiled/sample-023.html",
+          "tells": [
+            "ahd/require-named-grid"
+          ],
+          "byte_length": 4925,
+          "hash": "sha256:5366e62fe836630b24ac26eab1d5f4e945b479edde34164a314f20d34eb30197",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_mistralai_mistral-small-3.1-24b-instruct/compiled/sample-024.html",
+          "tells": [],
+          "byte_length": 5491,
+          "hash": "sha256:38d719d649b4534cbc6fb19418dbb9fb725273c7f70e589193dd5e968e9b0902",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_mistralai_mistral-small-3.1-24b-instruct/compiled/sample-025.html",
+          "tells": [
+            "ahd/require-named-grid"
+          ],
+          "byte_length": 5369,
+          "hash": "sha256:bc89b259bcec5d11a1eecfa795a2aebcd45f9e693f4cbac88a6097c537b543d4",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_mistralai_mistral-small-3.1-24b-instruct/compiled/sample-026.html",
+          "tells": [],
+          "byte_length": 5041,
+          "hash": "sha256:1bb5441d98e5cee51a5db4185877f82aa79a8094bce3826cd02aecd34ef5216d",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_mistralai_mistral-small-3.1-24b-instruct/compiled/sample-027.html",
+          "tells": [
+            "ahd/line-height-per-size",
+            "ahd/require-named-grid"
+          ],
+          "byte_length": 5012,
+          "hash": "sha256:79a29c1e6ee6f144c03d87d797ff82b6000a014306a62ddd4bb6dbaa5eab2afd",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_mistralai_mistral-small-3.1-24b-instruct/compiled/sample-028.html",
+          "tells": [
+            "ahd/require-named-grid"
+          ],
+          "byte_length": 5036,
+          "hash": "sha256:d9ed263aa738376faa858f5c8bb005e03ced4d33f19efaeb6cc36d414f563dfa",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_mistralai_mistral-small-3.1-24b-instruct/compiled/sample-029.html",
+          "tells": [
+            "ahd/line-height-per-size",
+            "ahd/require-named-grid"
+          ],
+          "byte_length": 4557,
+          "hash": "sha256:a3d3ef1590900405d93f2950b6149e2f68f558c445558b9beecd833ec997ab9b",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_mistralai_mistral-small-3.1-24b-instruct/compiled/sample-030.html",
+          "tells": [],
+          "byte_length": 5243,
+          "hash": "sha256:750d9106c59dbed4731265089f3b983534faa14e24bfa18e12a25338d00c7d04",
+          "scored": true
+        }
+      ]
+    },
+    {
+      "model": "@cf/openai/gpt-oss-120b",
+      "condition": "raw",
+      "samples": [
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_openai_gpt-oss-120b/raw/sample-001.html",
+          "tells": [
+            "ahd/weight-variety",
+            "ahd/require-type-pairing",
+            "ahd/line-height-per-size",
+            "ahd/radius-hierarchy"
+          ],
+          "byte_length": 2406,
+          "hash": "sha256:2729b16dbf0c10bd4f379803aee0f05c6ad648bc36e77dbef4ef976d320e80fb",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_openai_gpt-oss-120b/raw/sample-002.html",
+          "tells": [
+            "ahd/weight-variety",
+            "ahd/require-type-pairing",
+            "ahd/line-height-per-size"
+          ],
+          "byte_length": 2887,
+          "hash": "sha256:6822914498823d21bbaa06f6a0050bdaa04e908ad5bf886e0da8b9b9876aa371",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_openai_gpt-oss-120b/raw/sample-003.html",
+          "tells": [
+            "ahd/weight-variety",
+            "ahd/require-type-pairing",
+            "ahd/line-height-per-size",
+            "ahd/radius-hierarchy"
+          ],
+          "byte_length": 3288,
+          "hash": "sha256:c3c8619c37fcc570b162cb512b65a4a1436c640240f8a66eaaf7a3de35d414ab",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_openai_gpt-oss-120b/raw/sample-004.html",
+          "tells": [
+            "ahd/weight-variety",
+            "ahd/line-height-per-size",
+            "ahd/radius-hierarchy"
+          ],
+          "byte_length": 2203,
+          "hash": "sha256:e3a2b8921a3a1b9b31ae80ed4c3c80c21d5a48dde69f2cc82e213c02e8743593",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_openai_gpt-oss-120b/raw/sample-005.html",
+          "tells": [
+            "ahd/weight-variety",
+            "ahd/require-type-pairing",
+            "ahd/line-height-per-size",
+            "ahd/radius-hierarchy"
+          ],
+          "byte_length": 2846,
+          "hash": "sha256:0cff4f724ae09e38ba25560e91b458936d6bfff44470dd862d00c9acbd4d9a18",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_openai_gpt-oss-120b/raw/sample-006.html",
+          "tells": [
+            "ahd/line-height-per-size",
+            "ahd/radius-hierarchy"
+          ],
+          "byte_length": 3087,
+          "hash": "sha256:5fbe1fa8093371673b166db9ae2e398edac8f3b4450b3d6f5631369b9c35bb23",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_openai_gpt-oss-120b/raw/sample-007.html",
+          "tells": [
+            "ahd/weight-variety",
+            "ahd/line-height-per-size",
+            "ahd/require-named-grid",
+            "ahd/radius-hierarchy"
+          ],
+          "byte_length": 3478,
+          "hash": "sha256:1cf8d538c25d0e9418c8ffda45b86ae102a4cd9324eb1b989f722b628b8f6e9b",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_openai_gpt-oss-120b/raw/sample-008.html",
+          "tells": [
+            "ahd/line-height-per-size",
+            "ahd/radius-hierarchy"
+          ],
+          "byte_length": 2862,
+          "hash": "sha256:e21ff842e9bf89960315ec46ab5cbecf31f4e63b53994dc8f38084045d9b7966",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_openai_gpt-oss-120b/raw/sample-009.html",
+          "tells": [
+            "ahd/weight-variety",
+            "ahd/require-type-pairing",
+            "ahd/line-height-per-size",
+            "ahd/radius-hierarchy"
+          ],
+          "byte_length": 3626,
+          "hash": "sha256:5432c73cc5b23830bb0c19bb0f6793ce9c609c3540e863d4aea490ac402ed46a",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_openai_gpt-oss-120b/raw/sample-010.html",
+          "tells": [
+            "ahd/weight-variety",
+            "ahd/require-type-pairing",
+            "ahd/line-height-per-size",
+            "ahd/radius-hierarchy"
+          ],
+          "byte_length": 2867,
+          "hash": "sha256:77f75b123c916998e117fa1296663137c7f910c6850638e899b848b56170555f",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_openai_gpt-oss-120b/raw/sample-011.html",
+          "tells": [
+            "ahd/weight-variety",
+            "ahd/line-height-per-size",
+            "ahd/radius-hierarchy"
+          ],
+          "byte_length": 2847,
+          "hash": "sha256:6f9c919838cd2669be4a648676069b2b06105a474b0719d2d151e9302517f17e",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_openai_gpt-oss-120b/raw/sample-012.html",
+          "tells": [
+            "ahd/line-height-per-size"
+          ],
+          "byte_length": 2127,
+          "hash": "sha256:faac570b77acd5af89150245a4e77e15c6e9dbf552aed68aed3f667853b9a9a7",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_openai_gpt-oss-120b/raw/sample-013.html",
+          "tells": [
+            "ahd/weight-variety",
+            "ahd/require-type-pairing",
+            "ahd/line-height-per-size"
+          ],
+          "byte_length": 3085,
+          "hash": "sha256:7b4e1ab24ddffd9ac57ee16989f84a9e84f7101c27b87c34b337e13bb78913fa",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_openai_gpt-oss-120b/raw/sample-014.html",
+          "tells": [
+            "ahd/weight-variety",
+            "ahd/line-height-per-size",
+            "ahd/require-named-grid",
+            "ahd/radius-hierarchy"
+          ],
+          "byte_length": 3004,
+          "hash": "sha256:43c52767d27224de5983236dada4fe1c07defcd836fe1b32c22badc98848cbc9",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_openai_gpt-oss-120b/raw/sample-015.html",
+          "tells": [
+            "ahd/line-height-per-size"
+          ],
+          "byte_length": 2333,
+          "hash": "sha256:480d31d47129f27c2c5eba451e15ad9cfed5aa747c1e251202d8dce4b0db801b",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_openai_gpt-oss-120b/raw/sample-016.html",
+          "tells": [
+            "ahd/line-height-per-size"
+          ],
+          "byte_length": 2161,
+          "hash": "sha256:bdcaf16748f69d89d964eeb4300916e6e281662f41f09650bf5f156df5bf243e",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_openai_gpt-oss-120b/raw/sample-017.html",
+          "tells": [
+            "ahd/line-height-per-size",
+            "ahd/radius-hierarchy"
+          ],
+          "byte_length": 2004,
+          "hash": "sha256:0657477a00d0f292d9423ea928ef3df955fe60aca2f4c82d190ab0e602d3add2",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_openai_gpt-oss-120b/raw/sample-018.html",
+          "tells": [
+            "ahd/weight-variety",
+            "ahd/require-type-pairing",
+            "ahd/line-height-per-size",
+            "ahd/require-named-grid",
+            "ahd/radius-hierarchy"
+          ],
+          "byte_length": 2798,
+          "hash": "sha256:eab550a9f68a29749a5f6a8e5fe728f86666ea6008abc8da60cdf407ce45df6d",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_openai_gpt-oss-120b/raw/sample-019.html",
+          "tells": [
+            "ahd/weight-variety",
+            "ahd/require-type-pairing",
+            "ahd/line-height-per-size",
+            "ahd/require-named-grid",
+            "ahd/radius-hierarchy"
+          ],
+          "byte_length": 2997,
+          "hash": "sha256:046c35d7fd922e622efd5c71b99693d5ab0c355ae67221bc593694713db6fdff",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_openai_gpt-oss-120b/raw/sample-020.html",
+          "tells": [
+            "ahd/line-height-per-size",
+            "ahd/radius-hierarchy"
+          ],
+          "byte_length": 1849,
+          "hash": "sha256:80f3e58197aade6a033157ea682e4d3c72f8de5f7b40378ecde1da3c79eafb56",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_openai_gpt-oss-120b/raw/sample-021.html",
+          "tells": [
+            "ahd/weight-variety",
+            "ahd/line-height-per-size",
+            "ahd/radius-hierarchy"
+          ],
+          "byte_length": 2063,
+          "hash": "sha256:6b93d5669a6041f824d0833da2480e2e1042b07deb67ce64602eca3bae9bf4e2",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_openai_gpt-oss-120b/raw/sample-022.html",
+          "tells": [
+            "ahd/weight-variety",
+            "ahd/require-type-pairing",
+            "ahd/line-height-per-size",
+            "ahd/require-named-grid",
+            "ahd/radius-hierarchy"
+          ],
+          "byte_length": 3223,
+          "hash": "sha256:0b384ba06e7d96bb48cc4e6f82740c11be6d61599bb7a1cfd977bb4108772cea",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_openai_gpt-oss-120b/raw/sample-023.html",
+          "tells": [
+            "ahd/require-type-pairing",
+            "ahd/line-height-per-size",
+            "ahd/radius-hierarchy"
+          ],
+          "byte_length": 2362,
+          "hash": "sha256:a393db05a58312d27b11949d0bb4fa857f103ebd827111fdddcbe383024f2002",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_openai_gpt-oss-120b/raw/sample-024.html",
+          "tells": [
+            "ahd/weight-variety",
+            "ahd/require-type-pairing",
+            "ahd/line-height-per-size",
+            "ahd/radius-hierarchy"
+          ],
+          "byte_length": 2360,
+          "hash": "sha256:719fbc4d58338718e87c242c9cd14c9da383f19ab92cf2e33d649e40655733b1",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_openai_gpt-oss-120b/raw/sample-025.html",
+          "tells": [
+            "ahd/line-height-per-size",
+            "ahd/radius-hierarchy"
+          ],
+          "byte_length": 2081,
+          "hash": "sha256:619bf963e252a3b24c63a30c9ca7dcdbf10278504cb62c14b37f146363dc968a",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_openai_gpt-oss-120b/raw/sample-026.html",
+          "tells": [
+            "ahd/weight-variety",
+            "ahd/line-height-per-size",
+            "ahd/require-named-grid",
+            "ahd/radius-hierarchy"
+          ],
+          "byte_length": 2728,
+          "hash": "sha256:62e32137f45e058e20fc5b35cd2936f68048a9013b2f14a91c13e2f7e741c915",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_openai_gpt-oss-120b/raw/sample-027.html",
+          "tells": [
+            "ahd/require-type-pairing",
+            "ahd/line-height-per-size",
+            "ahd/radius-hierarchy"
+          ],
+          "byte_length": 2693,
+          "hash": "sha256:a1375adcac03ecb02334804694ae7bd56b3fe6a9038b65d00f2fa892341fbcd6",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_openai_gpt-oss-120b/raw/sample-028.html",
+          "tells": [
+            "ahd/weight-variety",
+            "ahd/line-height-per-size",
+            "ahd/radius-hierarchy"
+          ],
+          "byte_length": 2933,
+          "hash": "sha256:fa00d55cd6a315f3c8e8cfba6902faedb6856c5387099aa33acea0fb0fde8501",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_openai_gpt-oss-120b/raw/sample-029.html",
+          "tells": [
+            "ahd/weight-variety",
+            "ahd/require-type-pairing",
+            "ahd/line-height-per-size"
+          ],
+          "byte_length": 2774,
+          "hash": "sha256:337067a052288b2d397c4a3ea95371bf455c58bdbf99e31f06118b41cf3fe074",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_openai_gpt-oss-120b/raw/sample-030.html",
+          "tells": [
+            "ahd/weight-variety",
+            "ahd/require-type-pairing",
+            "ahd/line-height-per-size",
+            "ahd/radius-hierarchy"
+          ],
+          "byte_length": 2684,
+          "hash": "sha256:7fe5964c12796f0690128fdd8bed326cab0e0229675521b2593e2cff8a19215a",
+          "scored": true
+        }
+      ]
+    },
+    {
+      "model": "@cf/openai/gpt-oss-120b",
+      "condition": "compiled",
+      "samples": [
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_openai_gpt-oss-120b/compiled/sample-001.html",
+          "tells": [
+            "ahd/weight-variety"
+          ],
+          "byte_length": 3844,
+          "hash": "sha256:8d7b37ccf9eed76666a3ff063743c23036c1dc0adcef4204939446589f308fbb",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_openai_gpt-oss-120b/compiled/sample-002.html",
+          "tells": [
+            "ahd/weight-variety"
+          ],
+          "byte_length": 4059,
+          "hash": "sha256:31ed4e5cda6ae6a8ed363144980b44bb92ce1286129ffb91f0a6d8c958a8de1b",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_openai_gpt-oss-120b/compiled/sample-003.html",
+          "tells": [
+            "ahd/weight-variety"
+          ],
+          "byte_length": 5252,
+          "hash": "sha256:2b710174166d4eb0f7fcd13a976ca3e738c032b6e3c7e60ccbbc95e671db1569",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_openai_gpt-oss-120b/compiled/sample-004.html",
+          "tells": [],
+          "byte_length": 3609,
+          "hash": "sha256:b66d8b3daed67dec48010c6e77d1ad0fc23ffd09569c0bc0678edf64264bf290",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_openai_gpt-oss-120b/compiled/sample-005.html",
+          "tells": [
+            "ahd/weight-variety"
+          ],
+          "byte_length": 3512,
+          "hash": "sha256:c730280bbb6c88387d2979c5038a4cb2961a476d447d952a3c75eabe4318a29f",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_openai_gpt-oss-120b/compiled/sample-006.html",
+          "tells": [
+            "ahd/weight-variety"
+          ],
+          "byte_length": 3951,
+          "hash": "sha256:f25d8f2041f7586212b8a201bba6163daca0898d7046e3fb9fc56c5e452d54aa",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_openai_gpt-oss-120b/compiled/sample-007.html",
+          "tells": [
+            "ahd/weight-variety"
+          ],
+          "byte_length": 4183,
+          "hash": "sha256:b596f873459dec64e109a2b9d23e087329f32395fc4c67c881597093f210447c",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_openai_gpt-oss-120b/compiled/sample-008.html",
+          "tells": [
+            "ahd/weight-variety",
+            "ahd/radius-hierarchy",
+            "ahd/no-em-dashes-in-prose"
+          ],
+          "byte_length": 3810,
+          "hash": "sha256:b8a8f3221475cb0d50863759514376afdfab52910a706d028ef61f6d675261ee",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_openai_gpt-oss-120b/compiled/sample-009.html",
+          "tells": [
+            "ahd/weight-variety"
+          ],
+          "byte_length": 3153,
+          "hash": "sha256:37efd24fd7ec38bb4958d9a7c00db058e30773296f19cc6000a3751d9c80661a",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_openai_gpt-oss-120b/compiled/sample-010.html",
+          "tells": [
+            "ahd/weight-variety"
+          ],
+          "byte_length": 3874,
+          "hash": "sha256:babb1bb096b7f45eaca359e557689b5fed10ccd8b3c92a54a1172dc0decfe6aa",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_openai_gpt-oss-120b/compiled/sample-011.html",
+          "tells": [
+            "ahd/weight-variety"
+          ],
+          "byte_length": 4143,
+          "hash": "sha256:e402b7389fa37ae73148f1732ac9c0925507fa4f89019edadf87a034d1d32db3",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_openai_gpt-oss-120b/compiled/sample-012.html",
+          "tells": [
+            "ahd/weight-variety"
+          ],
+          "byte_length": 3803,
+          "hash": "sha256:78289f0ae6abf6932b4c0799fe71b1e882b2bf3eddb65e478ea87c3a6c8b9d32",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_openai_gpt-oss-120b/compiled/sample-013.html",
+          "tells": [
+            "ahd/weight-variety"
+          ],
+          "byte_length": 3585,
+          "hash": "sha256:e715352782f51ff29f26a80ac8a3739b1fc425a7d82698425eb7c5e791be5a86",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_openai_gpt-oss-120b/compiled/sample-014.html",
+          "tells": [
+            "ahd/weight-variety"
+          ],
+          "byte_length": 4721,
+          "hash": "sha256:f465150eaae34bf72c9bfeb52330b68a2ab4e7459e031b83254ccb6ea78d6b14",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_openai_gpt-oss-120b/compiled/sample-015.html",
+          "tells": [
+            "ahd/weight-variety",
+            "ahd/radius-hierarchy"
+          ],
+          "byte_length": 4377,
+          "hash": "sha256:d37ddbbfc33d3a1af270c55d31e4e8a1b7b9f8a4b5284e5504f383371f672c53",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_openai_gpt-oss-120b/compiled/sample-016.html",
+          "tells": [
+            "ahd/weight-variety"
+          ],
+          "byte_length": 3849,
+          "hash": "sha256:11bd70fdd09d491dfdf66b2ebf8e5e17497dcdf705e26312b56f3ee70827201c",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_openai_gpt-oss-120b/compiled/sample-017.html",
+          "tells": [
+            "ahd/weight-variety"
+          ],
+          "byte_length": 4236,
+          "hash": "sha256:0bbc05c984d7bc62ff77296b8151659e64cc9aa40f060fafd6450eb9ecb31ab7",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_openai_gpt-oss-120b/compiled/sample-018.html",
+          "tells": [
+            "ahd/weight-variety",
+            "ahd/no-flat-dark-mode"
+          ],
+          "byte_length": 3992,
+          "hash": "sha256:d732615c0376283e13365910b87e0ac7ce013344d581aaf6804fccff00f008ac",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_openai_gpt-oss-120b/compiled/sample-019.html",
+          "tells": [],
+          "byte_length": 3876,
+          "hash": "sha256:79423e24fffb3afff3d5d8f472633d794c57483e24dfab6774d99a32251b0983",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_openai_gpt-oss-120b/compiled/sample-020.html",
+          "tells": [
+            "ahd/weight-variety"
+          ],
+          "byte_length": 3804,
+          "hash": "sha256:ffa94413d0a9b499fbeb1be61c74bacabe0d4e08830f91b1292b395ec6926679",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_openai_gpt-oss-120b/compiled/sample-021.html",
+          "tells": [],
+          "byte_length": 3458,
+          "hash": "sha256:1ddbb8f6d07800beb7339571834db825d40973a155b5c24d95f8eb8fe8037b9d",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_openai_gpt-oss-120b/compiled/sample-022.html",
+          "tells": [],
+          "byte_length": 3784,
+          "hash": "sha256:9116055b20f17a441586c8ad50abaa44a2ea6278ef988479193fabceac7d0b18",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_openai_gpt-oss-120b/compiled/sample-023.html",
+          "tells": [],
+          "byte_length": 3631,
+          "hash": "sha256:8fb80c05e3f82f8e675a1acbc97d160a5b2e33e40b0a0f4317c59310e0f6ee16",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_openai_gpt-oss-120b/compiled/sample-024.html",
+          "tells": [],
+          "byte_length": 4037,
+          "hash": "sha256:53ec0409997b583043c34787fc08067602ed0538d1498eb36d2b16e560ab5a48",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_openai_gpt-oss-120b/compiled/sample-025.html",
+          "tells": [
+            "ahd/weight-variety"
+          ],
+          "byte_length": 4162,
+          "hash": "sha256:dd4101a66b66ce85e060c388f70260470b6f464fcb75ff78e647bb68dfe0309b",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_openai_gpt-oss-120b/compiled/sample-026.html",
+          "tells": [
+            "ahd/weight-variety"
+          ],
+          "byte_length": 5125,
+          "hash": "sha256:779564a1f1b7168ee4bbc20c4d47d12182e35a0bd0fc6e91bf8a501df31205ae",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_openai_gpt-oss-120b/compiled/sample-027.html",
+          "tells": [],
+          "byte_length": 3525,
+          "hash": "sha256:4b58b65b56259ea84a7268b495e6bd7d7a0450c7864bc605d891e0d455833d4b",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_openai_gpt-oss-120b/compiled/sample-028.html",
+          "tells": [
+            "ahd/weight-variety",
+            "ahd/radius-hierarchy",
+            "ahd/no-em-dashes-in-prose"
+          ],
+          "byte_length": 4248,
+          "hash": "sha256:9fb3a26481e39bc761b115a89f6a446ee93377f3decf9ff6f2e5ad1aaefa2a94",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_openai_gpt-oss-120b/compiled/sample-029.html",
+          "tells": [
+            "ahd/weight-variety"
+          ],
+          "byte_length": 4199,
+          "hash": "sha256:d744a7323c005f24b8ded5ec2097739fc5ee5965a75544dfc2cafc0b05507f43",
+          "scored": true
+        },
+        {
+          "sample_id": "/home/runner/work/_temp/monthly-samples.vVCxNQ/swiss-editorial/_cf_openai_gpt-oss-120b/compiled/sample-030.html",
+          "tells": [
+            "ahd/weight-variety"
+          ],
+          "byte_length": 3972,
+          "hash": "sha256:0fecb5d880d510027eb87cfc2c9ce9386d3c9b54e56919d4172cf1b25efb9f98",
+          "scored": true
+        }
+      ]
+    },
+    {
+      "model": "@cf/qwen/qwen3-30b-a3b-fp8",
+      "condition": "raw",
+      "samples": []
+    },
+    {
+      "model": "@cf/qwen/qwen3-30b-a3b-fp8",
+      "condition": "compiled",
+      "samples": []
+    }
+  ],
+  "strata": [
+    {
+      "model": "@cf/google/gemma-4-26b-a4b-it",
+      "severity": "error",
+      "estimator": "welch-t",
+      "df": 43.63687730171613,
+      "variance_floor": {
+        "raw": 0.24347881889126394,
+        "cmp": 0.18607378294328744
+      },
+      "variance_used": {
+        "raw": 0.24347881889126394,
+        "cmp": 0.18607378294328744
+      },
+      "bootstrap_cross_check": {
+        "method": "bca",
+        "estimate": 0.13043478260869565,
+        "lower": 0,
+        "upper": 0.391304347826087,
+        "iterations": 10000,
+        "alpha": 0.005,
+        "seed": 995
+      }
+    },
+    {
+      "model": "@cf/google/gemma-4-26b-a4b-it",
+      "severity": "warn",
+      "estimator": "welch-t",
+      "df": 44.974870699110376,
+      "variance_floor": {
+        "raw": 0.19005719653557937,
+        "cmp": 0.22984575258859344
+      },
+      "variance_used": {
+        "raw": 0.43873517786561256,
+        "cmp": 0.45652173913043476
+      },
+      "bootstrap_cross_check": {
+        "method": "bca",
+        "estimate": 1.3152173913043477,
+        "lower": 0.722826086956522,
+        "upper": 1.8260869565217392,
+        "iterations": 10000,
+        "alpha": 0.005,
+        "seed": 995
+      }
+    },
+    {
+      "model": "@cf/google/gemma-4-26b-a4b-it",
+      "severity": "info",
+      "estimator": "welch-t",
+      "df": 44.86869971851319,
+      "variance_floor": {
+        "raw": 0.19005719653557931,
+        "cmp": 0.18607378294328744
+      },
+      "variance_used": {
+        "raw": 0.19005719653557931,
+        "cmp": 0.18607378294328744
+      },
+      "bootstrap_cross_check": {
+        "method": "bca",
+        "estimate": 0,
+        "lower": 0,
+        "upper": 0,
+        "iterations": 10000,
+        "alpha": 0.005,
+        "seed": 995
+      }
+    },
+    {
+      "model": "@cf/meta/llama-4-scout-17b-16e-instruct",
+      "severity": "error",
+      "estimator": "welch-t",
+      "df": 57.68262310759554,
+      "variance_floor": {
+        "raw": 0.16474394517996913,
+        "cmp": 0.191142266651356
+      },
+      "variance_used": {
+        "raw": 0.16474394517996913,
+        "cmp": 0.191142266651356
+      },
+      "bootstrap_cross_check": {
+        "method": "bca",
+        "estimate": 0.9666666666666667,
+        "lower": 0.8,
+        "upper": 1,
+        "iterations": 10000,
+        "alpha": 0.005,
+        "seed": 995
+      }
+    },
+    {
+      "model": "@cf/meta/llama-4-scout-17b-16e-instruct",
+      "severity": "warn",
+      "estimator": "welch-t",
+      "df": 58,
+      "variance_floor": {
+        "raw": 0.16474394517996913,
+        "cmp": 0.16474394517996913
+      },
+      "variance_used": {
+        "raw": 0.16474394517996913,
+        "cmp": 0.16474394517996913
+      },
+      "bootstrap_cross_check": {
+        "method": "bca",
+        "estimate": -0.9333333333333333,
+        "lower": -1,
+        "upper": -0.7666666666666666,
+        "iterations": 10000,
+        "alpha": 0.005,
+        "seed": 995
+      }
+    },
+    {
+      "model": "@cf/meta/llama-4-scout-17b-16e-instruct",
+      "severity": "info",
+      "estimator": "welch-t",
+      "df": 58,
+      "variance_floor": {
+        "raw": 0.16474394517996904,
+        "cmp": 0.16474394517996904
+      },
+      "variance_used": {
+        "raw": 0.16474394517996904,
+        "cmp": 0.16474394517996904
+      },
+      "bootstrap_cross_check": {
+        "method": "bca",
+        "estimate": 0,
+        "lower": 0,
+        "upper": 0,
+        "iterations": 10000,
+        "alpha": 0.005,
+        "seed": 995
+      }
+    },
+    {
+      "model": "@cf/mistralai/mistral-small-3.1-24b-instruct",
+      "severity": "error",
+      "estimator": "welch-t",
+      "df": 57.68262310759556,
+      "variance_floor": {
+        "raw": 0.191142266651356,
+        "cmp": 0.16474394517996904
+      },
+      "variance_used": {
+        "raw": 0.191142266651356,
+        "cmp": 0.16474394517996904
+      },
+      "bootstrap_cross_check": {
+        "method": "bca",
+        "estimate": 0.9666666666666667,
+        "lower": 0.8,
+        "upper": 1,
+        "iterations": 10000,
+        "alpha": 0.005,
+        "seed": 995
+      }
+    },
+    {
+      "model": "@cf/mistralai/mistral-small-3.1-24b-instruct",
+      "severity": "warn",
+      "estimator": "welch-t",
+      "df": 49.458075650798214,
+      "variance_floor": {
+        "raw": 0.16474394517996913,
+        "cmp": 0.25
+      },
+      "variance_used": {
+        "raw": 0.25862068965517243,
+        "cmp": 0.6264367816091955
+      },
+      "bootstrap_cross_check": {
+        "method": "bca",
+        "estimate": 1.6666666666666665,
+        "lower": 1.1666666666666665,
+        "upper": 2.1,
+        "iterations": 10000,
+        "alpha": 0.005,
+        "seed": 995
+      }
+    },
+    {
+      "model": "@cf/mistralai/mistral-small-3.1-24b-instruct",
+      "severity": "info",
+      "estimator": "welch-t",
+      "df": 58,
+      "variance_floor": {
+        "raw": 0.16474394517996904,
+        "cmp": 0.16474394517996904
+      },
+      "variance_used": {
+        "raw": 0.16474394517996904,
+        "cmp": 0.16474394517996904
+      },
+      "bootstrap_cross_check": {
+        "method": "bca",
+        "estimate": 0,
+        "lower": 0,
+        "upper": 0,
+        "iterations": 10000,
+        "alpha": 0.005,
+        "seed": 995
+      }
+    },
+    {
+      "model": "@cf/openai/gpt-oss-120b",
+      "severity": "error",
+      "estimator": "welch-t",
+      "df": 55.28187364950904,
+      "variance_floor": {
+        "raw": 0.25,
+        "cmp": 0.16474394517996904
+      },
+      "variance_used": {
+        "raw": 0.25862068965517243,
+        "cmp": 0.16474394517996904
+      },
+      "bootstrap_cross_check": {
+        "method": "bca",
+        "estimate": 0.5,
+        "lower": 0.23333333333333334,
+        "upper": 0.7333333333333333,
+        "iterations": 10000,
+        "alpha": 0.005,
+        "seed": 995
+      }
+    },
+    {
+      "model": "@cf/openai/gpt-oss-120b",
+      "severity": "warn",
+      "estimator": "welch-t",
+      "df": 56.08168408577863,
+      "variance_floor": {
+        "raw": 0.16474394517996913,
+        "cmp": 0.24989023299249707
+      },
+      "variance_used": {
+        "raw": 0.8505747126436778,
+        "cmp": 0.5850574712643679
+      },
+      "bootstrap_cross_check": {
+        "method": "bca",
+        "estimate": 1.6999999999999997,
+        "lower": 1,
+        "upper": 2.2333333333333334,
+        "iterations": 10000,
+        "alpha": 0.005,
+        "seed": 995
+      }
+    },
+    {
+      "model": "@cf/openai/gpt-oss-120b",
+      "severity": "info",
+      "estimator": "welch-t",
+      "df": 58,
+      "variance_floor": {
+        "raw": 0.16474394517996904,
+        "cmp": 0.16474394517996904
+      },
+      "variance_used": {
+        "raw": 0.16474394517996904,
+        "cmp": 0.16474394517996904
+      },
+      "bootstrap_cross_check": {
+        "method": "bca",
+        "estimate": 0,
+        "lower": 0,
+        "upper": 0,
+        "iterations": 10000,
+        "alpha": 0.005,
+        "seed": 995
+      }
+    },
+    {
+      "model": "@cf/qwen/qwen3-30b-a3b-fp8",
+      "severity": "error"
+    },
+    {
+      "model": "@cf/qwen/qwen3-30b-a3b-fp8",
+      "severity": "warn"
+    },
+    {
+      "model": "@cf/qwen/qwen3-30b-a3b-fp8",
+      "severity": "info"
+    }
+  ]
+}
