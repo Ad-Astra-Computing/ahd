@@ -21,7 +21,7 @@
           src = ./.;
           inherit nodejs;
 
-          npmDepsHash = "sha256-WqE0Sl9y1HZRBfDZltPP3qglQ5pmY0V0l8kzm27zxZM=";
+          npmDepsHash = "sha256-6HP3wZGtVpBkk/vi74cm2KNCeq5N0Z083TAij9i0WCQ=";
 
           # Run `tsc` to produce dist/; bin/*.js imports from dist/.
           npmBuildScript = "build";
